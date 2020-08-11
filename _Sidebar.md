@@ -1,5 +1,5 @@
 [Home](https://github.com/FactoryXCode/MfPack/wiki)
-[HeaderTranslationStyle](https://github.com/FactoryXCode/MfPack/wiki/)
+[HeaderTranslationStyle](https://github.com/FactoryXCode/MfPack/wiki/HeaderTranslationStyle)
 [MfPack Files](https://github.com/FactoryXCode/MfPack/wiki/)
 [MfPack Structure](https://github.com/FactoryXCode/MfPack/wiki/)
 [Media Foundation Tools](https://github.com/FactoryXCode/MfPack/wiki/)
