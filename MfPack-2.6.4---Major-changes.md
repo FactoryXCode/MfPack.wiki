@@ -13,7 +13,7 @@ MfPack 2.6.4 - Major changes
    - DirectX               - MfPack DirectX translations.
   
         
-For details of the included files and their location see [here](https://sourceforge.net/p/mfpack/wiki/MfPack%20Files/)
+For details of the included files and their location see [here](https://github.com/FactoryXCode/MfPack/wiki/MfPack-Files)
 
 
 Wtypes.h, GuidDef.h and WTypesBase.h are merged into MfPack.MfpTypes.pas,
