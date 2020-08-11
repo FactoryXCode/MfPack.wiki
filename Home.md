@@ -16,11 +16,11 @@ _MFPack is using the name *Media Foundation*, to cover all platforms related to 
 **EndpointVolume API.** Clients use this API to directly access the volume controls on audio endpoint devices. This API is primarily used by applications that manage exclusive-mode audio streams.
 
 **DirectX** The folllowing API's are included, to support Media Foundation.
-  D2D1 API
-  DirectComposition API
-  DirectWrite API
-  DXGI API
-  XAudio2 API
+  *   D2D1 API
+  *   DirectComposition API
+  *   DirectWrite API
+  *   DXGI API
+  *   XAudio2 API
 
 ***Notes:***
 DirectShow and Clootie DirectX platforms are included with MfPack but, those are not maintenanced by FactoryX. DirectShow and Clootie DirectX are not nesscessarerly needed for MfPack, except for some interfaces that are not yet translated to the latest API's.
