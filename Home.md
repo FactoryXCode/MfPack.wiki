@@ -7,13 +7,27 @@ _MFPack is using the name *Media Foundation*, to cover all platforms related to 
 
 **This is what MfPack covers:**
 
-**Microsoft Media Foundation:** An end-to-end media pipeline, which supports playback, audio/video capture, and encoding (successor to DirectShow).
-**Windows Media Library Sharing Services:** Enables applications to discover media devices on the home network, and share media libraries on the home network and the Internet.
-**Core Audio APIs:** A low-level API for audio capture and audio rendering, which can be used to achieve minimum latency or to implement features that might not be entirely supported by higher-level media APIs.
-**Multimedia Device (MMDevice) API.** Clients use this API to enumerate the audio endpoint devices in the system.
-**Windows Audio Session API (WASAPI).** Clients use this API to create and manage audio streams to and from audio endpoint devices.
-**DeviceTopology API.** Clients use this API to directly access the topological features (for example, volume controls and multiplexers) that lie along the data paths inside hardware devices in audio adapters.
-**EndpointVolume API.** Clients use this API to directly access the volume controls on audio endpoint devices. This API is primarily used by applications that manage exclusive-mode audio streams.
+**Microsoft Media Foundation:** 
+An end-to-end media pipeline, which supports playback, audio/video capture, and encoding (successor to DirectShow).
+
+**Windows Media Library Sharing Services:** 
+Enables applications to discover media devices on the home network, and share media libraries on the home network and the Internet.
+
+**Core Audio APIs:**
+A low-level API for audio capture and audio rendering, which can be used to achieve minimum latency or to implement features that might not be entirely supported by higher-level media APIs.
+
+**Multimedia Device (MMDevice) API.**
+Clients use this API to enumerate the audio endpoint devices in the system.
+
+**Windows Audio Session API (WASAPI).**
+Clients use this API to create and manage audio streams to and from audio endpoint devices.
+
+**DeviceTopology API.**
+Clients use this API to directly access the topological features (for example, volume controls and multiplexers) that lie along the data paths inside hardware devices in audio adapters.
+
+**EndpointVolume API.**
+Clients use this API to directly access the volume controls on audio endpoint devices. This API is primarily used by applications that manage exclusive-mode audio streams.
+
 
 **DirectX** The folllowing API's are included, to support Media Foundation.
   *   D2D1 API
