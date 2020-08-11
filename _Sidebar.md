@@ -1,4 +1,4 @@
-[Home](https://github.com/FactoryXCode/MfPack/wiki/Home)
+[Home](https://github.com/FactoryXCode/MfPack/wiki)
 [HeaderTranslationStyle](https://github.com/FactoryXCode/MfPack/wiki/)
 [MfPack Files](https://github.com/FactoryXCode/MfPack/wiki/)
 [MfPack Structure](https://github.com/FactoryXCode/MfPack/wiki/)
