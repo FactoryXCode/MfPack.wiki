@@ -1,13 +1,14 @@
 **Setup MfPack**
 1. Unpack "MfPack Xxxx.zip" to an empty source code map (for example ..\Sources\MfPackxxx).
 2. Open the "MfPackXxxx.dsk", within your Delphi IDE.
-3. Add the appropiate maps to the Project/Searchpath: 
-\Sources\MfPackXxxx\Shared;
-\Sources\MfPackXxxx\MediaFoundation;
-\Sources\MfPackXxxx\CoreAudio;
-\Sources\MfPackXxxx\DirectX;
-\Sources\MfPackXxxx\DirectX\XAudio;
-\Sources\MfPackXxxx\DirectX\Other API's
+3. Add the appropiate maps to the Project/Searchpath:
+ 
+* \Sources\MfPackXxxx\Shared;
+* \Sources\MfPackXxxx\MediaFoundation;
+* \Sources\MfPackXxxx\CoreAudio;
+* \Sources\MfPackXxxx\DirectX;
+* \Sources\MfPackXxxx\DirectX\XAudio;
+* \Sources\MfPackXxxx\DirectX\Other API's
 
 
 4. Compile (for debug or release and windows 32 or 64 bit.)
