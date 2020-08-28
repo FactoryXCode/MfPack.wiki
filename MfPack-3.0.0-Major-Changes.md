@@ -15,6 +15,7 @@ All common WinApi related units are named WinApi.unitname.pas
 
 
 The main reason for these conventions is, to prevent namingclashes when Embarcadero/Idera did not update the rtl to the latest Windows SDK and we did.
+
 For example: 
 Even Delphi "Sydney" has an incomplete ActiveX.pas in the rtl. 
 This unit is not maintenanced for years, while Microsoft updated a lot of the integrated headers (API). 
