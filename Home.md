@@ -46,11 +46,11 @@ If you're not intended to develop applications that rely on Media Foundation or 
 
 **NOTE:** This page is always under construction.
 
-Project Members:
-Ciaran
-FactoryX (admin)
-Tony Kalf
-Ian Krigsman
-Tilo Güldner
-TopPlay
+**Project Members:**
+* Ciaran
+* FactoryX (admin)
+* Tony Kalf
+* Ian Krigsman
+* Tilo Güldner
+* TopPlay
 
