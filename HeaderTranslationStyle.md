@@ -27,11 +27,10 @@ For pure readability we always use the **const** modifier to assign an initial v
 ( Note that a C++ const is not the same as in Delphi)
 There are some exceptions: Interfaces and some pointer types don't have a modifier in a function at all. That is because Interfaces will not have a reference count if the modifier is set to "const". This could create some weird and difficult to trace exceptions. 
 
-**The MfPack.inc file**
+**The WinApi.WinApiTypes.inc file**
 
-MfPack.inc includes all version types and definitions that are not always present in a Delphi version. 
-To make MfPack as flexible  as possible for all Delphi versions , users should read and adjust the content if necessary, to solve compatabilly issues and
-add adjustments Embarcadero did not for their updates of the Windows Api.
-
+WinApi.WinApiTypes.inc includes all version types and definitions that are not always present in a Delphi version. 
+To make MfPack as flexible as possible for all Delphi versions, users should read and adjust the content if necessary, to solve compatabilly issues and
+add adjustments Embarcadero/Idera did not for their updates of the Windows Api (rtl/win)
 
 **NOTE:** This page is always under construction.
