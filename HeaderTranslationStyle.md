@@ -30,6 +30,6 @@ There are some exceptions: Interfaces and some pointer types don't have a modifi
 **The WinApiTypes.inc include file**
 
 WinApiTypes.inc includes all version types and definitions that are not always present in a Delphi version. 
-To make MfPack as flexible as possible for all Delphi versions, users should read and adjust the content if necessary, to solve compatabilly or/and name-mangling issues and edit adjustments Embarcadero/Idera did, not yet, with the Windows Api (rtl/win).
+To make MfPack as flexible as possible for all Delphi versions, users should read and adjust the content if necessary, to solve compatabilly or/and name-mangling issues and edit adjustments where Embarcadero/Idera did not yet, corrected the Windows Api (rtl/win).
 
 **NOTE:** This page is always under construction.
