@@ -18,7 +18,7 @@ Translated headers have the following structure:
 
 To keep as close as possible to the translated C++ header naming conventions, we did not add Delphi friendly naming stuff if not really necessary.
 You are free to add those specific Delphi conventions, if you have, need or for any other reason wants to do so.
-In our opinion those conventions are ridicule and only makes reading the original headers explained on MSDN or docs.microsoft.com more painfull than they should.
+In our opinion those conventions are ridicule and only makes reading the original headers explained on MSDN or docs.microsoft.com more difficult to read than they should.
 
 **What about In, out and var modifiers?**
 
