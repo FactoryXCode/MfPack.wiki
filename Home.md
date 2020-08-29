@@ -5,7 +5,7 @@ Microsoft Media Foundation is part of the brand new platforms to play, record, s
 **MfPack: What it is**
 _MFPack is using the name *Media Foundation*, to cover all platforms related to Multimedia for the Windows Operating System (OS) starting from Windows Vista._
 
-**This is what MfPack covers:**
+# This is what MfPack covers:
 
 **Microsoft Media Foundation:** 
 An end-to-end media pipeline, which supports playback, audio/video capture, and encoding (successor to DirectShow).
@@ -37,7 +37,7 @@ Clients use this API to directly access the volume controls on audio endpoint de
   *   XAudio2 API
 
 ***Notes:***
-DirectShow and Clootie DirectX platforms are not included with MfPack. DirectShow and Clootie DirectX are not nesscessarerly needed for MfPack, except for some interfaces that are not yet translated to the latest API's or a sample like DuckingMediaPlayer.
+DirectShow and Clootie DirectX platforms are not included with MfPack. DirectShow and Clootie DirectX are not necessarily needed for MfPack, except for some interfaces that are not yet translated to the latest API's or a sample like DuckingMediaPlayer.
 
 Until Windows 10, both platforms will be operational within the Windows family (that is what MS says).
 If you're not intended to develop applications that rely on Media Foundation or you are a happy owner of a Delphi version that does not includes the translations of DirectShow, DirectSound and DirectX, then we advise you to get the latest DirectShow, DirectSound and DirectX versions:
