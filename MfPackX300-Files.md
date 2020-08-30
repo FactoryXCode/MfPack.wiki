@@ -24,13 +24,17 @@ To find the header and library for a specific API element,
 consult the reference pages in the [Media Foundation Programming Reference.](https://docs.microsoft.com/en-us/windows/win32/medfound/media-foundation-programming-reference)
 
 
-#   Root
-  Readme.txt
+#   Root (MfPack)
+* Readme1st.txt
+* Readme_mfpack.txt
+* About.txt
+* License.txt
+
 
 #   Packages
-  MfPackXxxx.dpk  
+* MfPackX300.dpk  
 
-# src
+# src (Sources)
   
 ### CoreAudioApi
 *   WinApi.CoreAudioApi.AudEvCod.pas (audevcod.h)
