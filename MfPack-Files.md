@@ -215,13 +215,13 @@ consult the reference pages in the [Media Foundation Programming Reference.](htt
 
 # Libraries (see Windows SDK)
 ===============================================
-dxva2.lib
-evr.lib
-mf.lib
-mfplat.lib
-mfplay.lib
-mfreadwrite.lib
-mfuuid.lib
+* dxva2.lib
+* evr.lib
+* mf.lib
+* mfplat.lib
+* mfplay.lib
+* mfreadwrite.lib
+* mfuuid.lib
 
 
 # Library Changes since Windows 7
