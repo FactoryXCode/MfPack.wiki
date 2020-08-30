@@ -24,15 +24,15 @@ To find the header and library for a specific API element,
 consult the reference pages in the [Media Foundation Programming Reference.](https://docs.microsoft.com/en-us/windows/win32/medfound/media-foundation-programming-reference)
 
 
-  **Root**
+#   Root
   Readme.txt
 
-  **Packages**
+#   Packages
   MfPackXxxx.dpk  
 
-  **src**
+# src
   
-# CoreAudioApi
+### CoreAudioApi
 *   WinApi.CoreAudioApi.AudEvCod.pas (audevcod.h)
 *   WinApi.CoreAudioApi.AudioAPOTypes.pas (audioapotypes.h)
 *   WinApi.CoreAudioApi.AudioClient.pas (audioclient.h)
@@ -48,7 +48,7 @@ consult the reference pages in the [Media Foundation Programming Reference.](htt
 *   WinApi.CoreAudioApi.MMDevApiUtils.pas (mmdevapiutils.h)
 *   WinApi.CoreAudioApi.MMDeviceApi.pas (mmdeviceapi.h)
  
-# MediaFoundationApi
+### MediaFoundationApi
 *   WinApi.MediaFoundationApi.CameraUIControl.pas (CameraUIControl.h)
 *   WinApi.MediaFoundationApi.CodecApi.pas (CodecApi.h)
 *   WinApi.MediaFoundationApi.Evr.pas (Evr.h)
@@ -75,7 +75,7 @@ consult the reference pages in the [Media Foundation Programming Reference.](htt
 *   WinApi.MediaFoundationApi.MfMetLib.pas
 *   WinApi.MediaFoundationApi.MfUtils.pas
 
-# Shared files
+### Shared files
 *   WinApi.ActiveX.OaIdl.pas (oaidl.h)
 *   WinApi.ActiveX.ObjBase.pas (objbase.h)
 *   WinApi.ActiveX.ObjIdl.pas (objidl.h)
@@ -120,15 +120,15 @@ consult the reference pages in the [Media Foundation Programming Reference.](htt
 *   WinApiTypes.inc (configuration file)
 
 
-# Windows Imaging Component (WIC)
+### Windows Imaging Component (WIC)
 *   WinApi.Wic.WinCodec.pas (wincodec.h)
 *   WinApi.Wic.WinCodecSdk.pas (wincodecsdk.h)
 
 
-#   DirectX
+### DirectX
 *** Common used DirectX api's by Media Foundation.***
  
-#   Common
+### Common
 *   WinApi.DirectX.D3D9.pas (d3d9.h)
 *   WinApi.DirectX.D3D9Caps.pas (d3d9caps.h)
 *   WinApi.DirectX.D3D9Types.pas (d3d9types.h)
@@ -137,7 +137,7 @@ consult the reference pages in the [Media Foundation Programming Reference.](htt
 *   WinApi.DirectX.XInput.pas (xinput.h)
 
 
-#   DirectX Video Acceleration (DXVA) 2.0
+### DirectX Video Acceleration (DXVA) 2.0
 ***API and a corresponding DDI for using hardware acceleration to speed up video processing.***
 *   WinApi.DirectX.DXVA.pas (dxva.h)
 *   WinApi.DirectX.DXVA2Api.pas (dxva2api.h)
@@ -147,7 +147,7 @@ consult the reference pages in the [Media Foundation Programming Reference.](htt
 *   WinApi.DirectX.DXVAHd.pas (dxvahd.h)
 
 
-#   XAudio2
+### XAudio2
 ***Xbox game sound programming***
 *   WinApi.XAudio2.HrtfApoApi.pas (hrtfapoapi.h)
 *   WinApi.XAudio2.X3DAudio.pas (x3daudio.h)
@@ -163,7 +163,7 @@ consult the reference pages in the [Media Foundation Programming Reference.](htt
 **Note:** These files (packages) are included in the MfPack zip file.
 
 
-# D2D1
+### D2D1
 ***Direct2D***
 *   WinApi.DirectX.D2D1_1.pas (d2d1_1.h)
 *   WinApi.DirectX.D2D1_1Helper.pas (d2d1_1helper.h)
@@ -184,7 +184,7 @@ consult the reference pages in the [Media Foundation Programming Reference.](htt
 *   WinApi.DirectX.DCommon.pas (dcommon.h)
 
 
-# DirectWrite
+### DirectWrite
 ***High-quality text rendering, resolution-independent outline fonts, and full Unicode text and layout support.***
 *   WinApi.DirectX.DWrite.pas (dwrite.h)
 *   WinApi.DirectX.DWrite_1.pas (dwrite_1.h)
@@ -192,7 +192,7 @@ consult the reference pages in the [Media Foundation Programming Reference.](htt
 *   WinApi.DirectX.DWrite_3.pas (dwrite_3.h)
 
 
-# DXGI
+### DXGI
 ***DirectX Graphics Infrastructure***
 *   WinApi.DirectX.DXGI.pas (dxgi.h)
 *   WinApi.DirectX.DXGI1_2.pas (dxgi1_2.h)
@@ -206,14 +206,14 @@ consult the reference pages in the [Media Foundation Programming Reference.](htt
 *   WinApi.DirectX.DXGIType.pas (dxgitype.h)
 
 
-# DirectComposition
+### DirectComposition
 ***High-performance bitmap composition with transforms, effects, and animations.***
 *   WinApi.DirectX.DComp.pas (dcomp.h)
 *   WinApi.DirectX.DCompAnimation.pas (dcompanimation.h)
 *   WinApi.DirectX.DCompTypes.pas (dcomptypes.h)
 
 
-# Libraries (see Windows SDK)
+### Libraries (see Windows SDK)
 ===============================================
 * dxva2.lib
 * evr.lib
@@ -224,7 +224,7 @@ consult the reference pages in the [Media Foundation Programming Reference.](htt
 * mfuuid.lib
 
 
-# Library Changes since Windows 7
+### Library Changes since Windows 7
 ======================================================
 
 Starting in Windows 7, certain Media Foundation functions are exported from 
@@ -238,7 +238,7 @@ Note: Since the latest RS5 update, the minimum required Windows version is Vista
       and the fully supported Windows version is 10 RedStone 5.
   
 
-**REMARKS:**
+## REMARKS:
 
 The main root holds a directory "/src", this directory contains all units used by Media Foundation,
 Audio Core and DirectX.
