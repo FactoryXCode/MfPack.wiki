@@ -138,7 +138,7 @@ consult the reference pages in the [Media Foundation Programming Reference.](htt
 
 
 #   DirectX Video Acceleration (DXVA) 2.0
-***an API and a corresponding DDI for using hardware acceleration to speed up video processing.***
+***API and a corresponding DDI for using hardware acceleration to speed up video processing.***
 *   WinApi.DirectX.DXVA.pas (dxva.h)
 *   WinApi.DirectX.DXVA2Api.pas (dxva2api.h)
 *   WinApi.DirectX.DXVA2SWDev.pas (dxva2SWDev.h)
