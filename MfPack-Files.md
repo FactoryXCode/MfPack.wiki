@@ -93,7 +93,6 @@ consult the reference pages in the [Media Foundation Programming Reference.](htt
 *   WinApi.DevpKey.pas (devpkey.h)
 *   WinApi.DevPropDef.pas (devpropdef.h)
 *   WinApi.DvdMedia.pas (dvdmedia.h)
-*   WinApi.Dxva2Trace.pas (dxva2trace.h)
 *   WinApi.Evntcons.pas (evntcons.h)
 *   WinApi.Evntprov.pas (evntprov.h)
 *   WinApi.Evntrace.pas (evntrace.h)
@@ -134,15 +133,20 @@ consult the reference pages in the [Media Foundation Programming Reference.](htt
 *   WinApi.DirectX.D3D9Caps.pas (d3d9caps.h)
 *   WinApi.DirectX.D3D9Types.pas (d3d9types.h)
 *   WinApi.DirectX.D3DCommon.pas (d3dcommon.h)
-*   WinApi.DirectX.DCommon.pas (dcommon.h)
-*   WinApi.DirectX.DocumentTarget.pas (documenttarget.h)*
-*   WinApi.DirectX.DxVa.pas (dxva.h)
-*   WinApi.DirectX.DxVa2Api.pas (dxva2api.h)
-*   WinApi.DirectX.DxVa9Typ.pas (dxva9typ.h)
-*   WinApi.DirectX.DxVaHd.pas (dxvahd.h)*
+*   WinApi.DirectX.DocumentTarget.pas (documenttarget.h)
 *   WinApi.DirectX.XInput.pas (xinput.h)
 
-  
+
+#   DirectX Video Acceleration (DXVA) 2.0
+***an API and a corresponding DDI for using hardware acceleration to speed up video processing.***
+*   WinApi.DirectX.DXVA.pas (dxva.h)
+*   WinApi.DirectX.DXVA2Api.pas (dxva2api.h)
+*   WinApi.DirectX.DXVA2SWDev.pas (dxva2SWDev.h)
+*   WinApi.DirectX.DXVA2Trace.pas (dxva2trace.h)
+*   WinApi.DirectX.DXVA9Typ.pas (dxva9typ.h)
+*   WinApi.DirectX.DXVAHd.pas (dxvahd.h)
+
+
 #   XAudio2
 ***Xbox game sound programming***
 *   WinApi.XAudio2.HrtfApoApi.pas (hrtfapoapi.h)
@@ -156,7 +160,7 @@ consult the reference pages in the [Media Foundation Programming Reference.](htt
   
   
 **For those Delphi versions not having the latest updates or don't support the following Api's.**
-**Note:** These files (packages) are included with the MfPack zip file.
+**Note:** These files (packages) are included in the MfPack zip file.
 
 
 # D2D1
