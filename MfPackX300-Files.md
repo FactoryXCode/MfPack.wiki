@@ -29,7 +29,7 @@ consult the reference pages in the [Media Foundation Programming Reference.](htt
 * Readme_mfpack.txt
 * About.txt
 * License.txt
-
+* Mozilla Public License, version 2.0.pdf
 
 #   Packages
 * MfPackX300.dpk  
