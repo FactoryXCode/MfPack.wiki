@@ -3,7 +3,7 @@
 Microsoft Media Foundation is part of the brand new platforms to play, record, stream etc. multimedia of any kind.
 
 **What about MfPack**
-_MFPack is using the name *Media Foundation*, to cover all platforms related to Multimedia for the Windows Operating System (OS) starting from Windows Vista._
+_MFPack is the Delphi version of Microsoft Media Foundation, Core Audio etc. for the Windows Operating System (OS)_
 
 # This is what MfPack covers:
 
