@@ -47,7 +47,7 @@ consult the reference pages in the [Media Foundation Programming Reference.](htt
 *   WinApi.CoreAudioApi.AudioSessionTypes.pas (audiosessiontypes.h)
 *   WinApi.CoreAudioApi.DeviceCategories.pas (devicecategories.h)
 *   WinApi.CoreAudioApi.DeviceTopology.pas (devicetopology.h)
-*   WinApi.CoreAudioApi.DevTopoUtils.pas (devtopoutils.h)
+*   WinApi.CoreAudioApi.DevTopoUtils.pas (Device Topology Utilities)
 *   WinApi.CoreAudioApi.Endpointvolume.pas (endpointvolume.h)
 *   WinApi.CoreAudioApi.MMDevApiUtils.pas (mmdevapiutils.h)
 *   WinApi.CoreAudioApi.MMDeviceApi.pas (mmdeviceapi.h)
