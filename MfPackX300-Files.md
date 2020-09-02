@@ -49,7 +49,7 @@ consult the reference pages in the [Media Foundation Programming Reference.](htt
 *   WinApi.CoreAudioApi.DeviceTopology.pas (devicetopology.h)
 *   WinApi.CoreAudioApi.DevTopoUtils.pas (Device Topology Utilities)
 *   WinApi.CoreAudioApi.Endpointvolume.pas (endpointvolume.h)
-*   WinApi.CoreAudioApi.MMDevApiUtils.pas (mmdevapiutils.h)
+*   WinApi.CoreAudioApi.MMDevApiUtils.pas (Mmdevice Api Utilities)
 *   WinApi.CoreAudioApi.MMDeviceApi.pas (mmdeviceapi.h)
  
 ### MediaFoundationApi
