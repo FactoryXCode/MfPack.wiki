@@ -4,7 +4,6 @@
 
 Microsoft Media Foundation is part of the brand new platforms to play, record, stream etc. multimedia of any kind.
 
-**What about MfPack**
 _MFPack is the Delphi version of Microsoft Media Foundation, Core Audio etc. for the Windows Operating System (OS)_
 
 # This is what MfPack covers:
@@ -30,6 +29,8 @@ Clients use this API to directly access the topological features (for example, v
 **EndpointVolume API.**
 Clients use this API to directly access the volume controls on audio endpoint devices. This API is primarily used by applications that manage exclusive-mode audio streams.
 
+** Windows Imaging Component**   
+  *   WIC API
 
 **DirectX** The folllowing API's are included, to support Media Foundation.
   *   D2D1 API
@@ -46,7 +47,8 @@ If you're not intended to develop applications that rely on Media Foundation or 
 [Clootie](http://www.clootie.ru/delphi/index.html) and [DSPack 2.3.1 (SourceForce)](https://sourceforge.net/projects/dspack/) or for a maintained version up to Delphi XE8 [DSPack 2.3.3 (Github)](https://github.com/micha137/dspack-continued-mirror-for-delphinus).
 
 
-**NOTE:** This page is always under construction.
+This page is always under construction!
+
 
 **Project Members:**
 * Ciaran
