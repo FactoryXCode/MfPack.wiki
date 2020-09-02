@@ -37,6 +37,7 @@ Clients use this API to directly access the volume controls on audio endpoint de
   *   DirectComposition API
   *   DirectWrite API
   *   DXGI API
+  *   DXVA API
   *   XAudio2 API
 
 ***Notes:***
