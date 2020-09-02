@@ -29,7 +29,7 @@ Clients use this API to directly access the topological features (for example, v
 **EndpointVolume API.**
 Clients use this API to directly access the volume controls on audio endpoint devices. This API is primarily used by applications that manage exclusive-mode audio streams.
 
-** Windows Imaging Component**   
+**Windows Imaging Component**   
   *   WIC API
 
 **DirectX** The folllowing API's are included, to support Media Foundation.
