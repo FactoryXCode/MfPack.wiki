@@ -1,6 +1,6 @@
  [Home](https://github.com/FactoryXCode/MfPack/wiki)
 *  [HeaderTranslationStyle](https://github.com/FactoryXCode/MfPack/wiki/HeaderTranslationStyle)
-*  [MfPack Files](https://github.com/FactoryXCode/MfPack/wiki/MfPack-Files)
+*  [MfPack Files](https://github.com/FactoryXCode/MfPack/wiki/MfPackX300-Files)
 *  [MfPack Structure](https://github.com/FactoryXCode/MfPack/wiki/)
 *  [Media Foundation Tools](https://github.com/FactoryXCode/MfPack/wiki/Media-Foundation-Tools)
 *  [How To..](https://github.com/FactoryXCode/MfPack/wiki/How-To..)
