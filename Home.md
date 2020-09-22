@@ -40,7 +40,12 @@ Clients use this API to directly access the volume controls on audio endpoint de
   *   DXVA API
   *   XAudio2 API
 
-***Notes:***
+**Windows Media**
+The full Windows Media Api.
+_Note that Delphi's implementation (MMSystem) is just a part of this Api._
+
+
+***about DirectShow, DirectSound and DirectX***
 DirectShow and Clootie DirectX platforms are not included with MfPack. DirectShow and Clootie DirectX are not necessarily needed for MfPack, except for some interfaces that are not yet translated to the latest API's or a sample like DuckingMediaPlayer.
 
 Until Windows 10, both platforms will be operational within the Windows family (that is what MS says).
