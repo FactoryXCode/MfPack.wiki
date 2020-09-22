@@ -107,8 +107,6 @@ consult the reference pages in the [Media Foundation Programming Reference.](htt
 *   WinApi.KsMedia.pas (ksmedia.h)
 *   WinApi.KsProxy.pas (ksproxy.h)
 *   WinApi.MediaObj.pas (mediaobj.h)
-*   WinApi.MmDdk.pas (mmddk.h)
-*   WinApi.MmReg.pas (mmreg.h)
 *   WinApi.MmStream.pas (mmstream.h)
 *   WinApi.Relogger.pas (relogger.h)
 *   WinApi.ServProv.pas (servprov.h)
