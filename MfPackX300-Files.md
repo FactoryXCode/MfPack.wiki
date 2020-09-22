@@ -123,6 +123,17 @@ consult the reference pages in the [Media Foundation Programming Reference.](htt
 *   WinApi.Wmistr.pas (wmistr.h)
 *   WinApiTypes.inc (configuration file)
 
+### Windows MultiMedia (WinMM)
+WinApi.WinMM.DigitalV (digitalv.h)
+WinApi.WinMM.JoyStickApi (joystickapi.h)
+WinApi.WinMM.MMDdk (mmddk.h)
+WinApi.WinMM.MMeApi (mmeapi.h)
+WinApi.WinMM.MMiscApi (mmiscapi.h)
+WinApi.WinMM.MMReg (mmreg.h)
+WinApi.WinMM.MsAcm (msacm.h)
+WinApi.WinMM.TimeApi (timeapi.h)
+WinApi.WinMM.Vfw (vfw.h)
+
 
 ### Windows Imaging Component (WIC)
 *   WinApi.Wic.WinCodec.pas (wincodec.h)
