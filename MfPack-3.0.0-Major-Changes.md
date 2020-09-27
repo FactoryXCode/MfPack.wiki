@@ -33,8 +33,9 @@ Rtl/Win WinApi.StructuredQueryCondition.pas newest update is called WinApi.Struc
 
 Added "Packages" and "Samples" to the map-structure.
 
-**Note**
+**Notes**
 
-Microsoft is deprecating ActiveX, but maintaining the headerfiles that ActiveX, MediaFoundation and other API's need.
+- Microsoft is deprecating ActiveX, to be more precise: The name ActiveX.. (What's in a name?)
+- Microsoft is still maintaining the headerfiles that MediaFoundation and other API's need, from ActiveX.
 
 
