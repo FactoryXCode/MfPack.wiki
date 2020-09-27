@@ -15,7 +15,7 @@ An end-to-end media pipeline, which supports playback, audio/video capture, and 
 Enables applications to discover media devices on the home network, and share media libraries on the home network and the Internet.
 
 **Core Audio APIs:**
-A low-level API for audio capture and audio rendering, which can be used to achieve minimum latency or to implement features that might not be entirely supported by higher-level media APIs.
+A low-level API for audio capture and audio rendering, which can be used to achieve minimum latency or to implement features that might not be entirely supported by higher-level media APIs. Keep in minf that this API is designed for realtime audio processing. For this no compressed media is supported, only raw audio formats, primarily the Waveform Audio Format (WAV or WAVE) can be processed.
 
 **Multimedia Device (MMDevice) API.**
 Clients use this API to enumerate the audio endpoint devices in the system.
@@ -41,8 +41,8 @@ Clients use this API to directly access the volume controls on audio endpoint de
   *   XAudio2 API
 
 **Windows Media**
-The full Windows Media Api.
-_Note that Delphi's implementation (MMSystem) is just a part of this Api._
+The full Windows Media Api. This API has been added to MfPack to support the Core Audio API.
+_Note: Delphi's implementation (MMSystem) is just a sub-set of this Api._
 
 
 ***about DirectShow, DirectSound and DirectX***
