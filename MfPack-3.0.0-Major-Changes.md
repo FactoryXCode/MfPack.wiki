@@ -7,11 +7,11 @@ _where all units are catagorised for use in the rtl unit scope names._
 
 For example:
 
-All mediafoundation units are named WinApi.MediafoundationApi.unitname.pas
-All Core Audio units are named WinApi.CoreAudioApi.unitname.pas
-All DirectX related units are named WinApi.DirectX.unitname.pas
-All ActiveX related units are named WinApi.ActiveX.unitname.pas
-All common WinApi related units are named WinApi.unitname.pas
+ All mediafoundation units are named WinApi.MediafoundationApi.unitname.pas
+ All Core Audio units are named WinApi.CoreAudioApi.unitname.pas
+ All DirectX related units are named WinApi.DirectX.unitname.pas
+ All ActiveX related units are named WinApi.ActiveX.unitname.pas
+ All common WinApi related units are named WinApi.unitname.pas
 
 
 The main reason for these conventions is, to prevent namingclashes when Embarcadero/Idera did not update the rtl to the latest Windows SDK and we did ;-).
