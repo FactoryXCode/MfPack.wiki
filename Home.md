@@ -1,7 +1,5 @@
 **Media Foundation**
 
-**Media Foundation**
-
 Microsoft Media Foundation is part of the brand new platforms to play, record, stream etc. multimedia of any kind.
 
 _MFPack is the Delphi version of Microsoft Media Foundation, Core Audio etc. for the Windows Operating System (OS)_
