@@ -42,6 +42,7 @@ Clients use this API to directly access the volume controls on audio endpoint de
 
 ### Windows Media
 The full Windows Media Api. This API has been added to MfPack to support the Core Audio API.
+
 **Note:** _Delphi's implementation (MMSystem) is just a sub-set of this Api._
 
 
