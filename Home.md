@@ -31,7 +31,8 @@ Clients use this API to directly access the volume controls on audio endpoint de
 **Windows Imaging Component**   
   *   WIC API
 
-**DirectX** The folllowing API's are included, to support Media Foundation.
+**DirectX** 
+The folllowing API's are included, to support Media Foundation.
   *   D2D1 API
   *   DirectComposition API
   *   DirectWrite API
