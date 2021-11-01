@@ -3,7 +3,7 @@
 The complete file listing of MfPack.
 
 MfPack - Media Foundation headers
-Version 3.0.0 and higher
+Version 3.1.0 and higher
 
 Headers and libraries that define all of the Media Foundation APIs.
 
@@ -78,6 +78,7 @@ consult the reference pages in the [Media Foundation Programming Reference.](htt
 *   WinApi.MediaFoundationApi.MfpMediaTypeDebug.pas
 *   WinApi.MediaFoundationApi.MfMetLib.pas
 *   WinApi.MediaFoundationApi.MfUtils.pas
+*   WinApi.MediaFoundationApi.MfVirtualCamera.pas (MfVirtualCamera.h)
 
 ### Shared files
 *   WinApi.ActiveX.OaIdl.pas (oaidl.h)
@@ -100,6 +101,7 @@ consult the reference pages in the [Media Foundation Programming Reference.](htt
 *   WinApi.Evntcons.pas (evntcons.h)
 *   WinApi.Evntprov.pas (evntprov.h)
 *   WinApi.Evntrace.pas (evntrace.h)
+*   WinApi.ICodecApi.pas (ICodecApi.h)
 *   WinApi.FunctionDiscoveryKeys_devpkey.pas (functiondiscoverykeys_devpkey.h)
 *   WinApi.InitGuid.pas (initguid.h)
 *   WinApi.Inspectable.pas (inspectable.h)
