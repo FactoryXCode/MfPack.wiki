@@ -1,4 +1,4 @@
-# Major changes in MfPack version 3.0.0 Enigma.
+# Major changes in MfPack version 3.1.0 Bowie.
 
 **Unit naming convention**
 
@@ -21,7 +21,7 @@ The main reason for these conventions is, to prevent namingclashes when Embarcad
 For example: 
 Even Delphi "Sydney" has an incomplete ActiveX.pas in the rtl. 
 This unit is not maintenanced for years, while Microsoft updated a lot of the integrated headers (API). 
-So, if a part of the Delphi included ActiveX unit has been updated, the original unitname prefixed with "WinApi.ActiveX" will be used, to make clear this is an update of the rtl ActiveX unit.
+So, if a part of the Delphi included ActiveX unit has been updated, the original unit name prefixed with "WinApi.ActiveX" will be used, to make clear this is an update of the rtl ActiveX unit.
 
 **Existing and new units**
 
@@ -31,7 +31,7 @@ Rtl/Win WinApi.StructuredQueryCondition.pas newest update is called WinApi.Struc
 
 **Restructured package**
 
-Added "Packages" and "Samples" to the map-structure.
+Added "Packages", "Samples" and "Sandbox" to the map-structure.
 
 **Notes**
 
