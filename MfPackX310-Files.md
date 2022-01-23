@@ -32,7 +32,7 @@ consult the reference pages in the [Media Foundation Programming Reference.](htt
 * Mozilla Public License, version 2.0.pdf
 
 #   Packages
-* MfPackX300.dpk  
+* MfPackX310.dpk  
 
 # src (Sources)
   
@@ -94,7 +94,6 @@ consult the reference pages in the [Media Foundation Programming Reference.](htt
 *   WinApi.AmVideo.pas (amvideo.h)
 *   WinApi.ComBaseApi.pas (combaseapi.h)
 *   WinApi.Coml2Api.pas (coml2api.h)
-*   WinApi.Dbt.pas (dbt.h)
 *   WinApi.DevpKey.pas (devpkey.h)
 *   WinApi.DevPropDef.pas (devpropdef.h)
 *   WinApi.DvdMedia.pas (dvdmedia.h)
