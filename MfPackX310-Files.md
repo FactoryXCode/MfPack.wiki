@@ -123,6 +123,10 @@ consult the reference pages in the [Media Foundation Programming Reference.](htt
 *   WinApi.Wmistr.pas (wmistr.h)
 *   WinApiTypes.inc (configuration file)
 
+### System Services API
+*   System.Services.AtlThunk.pas (atlthunk.h)
+*   System.Services.Avrt.pas (avrt.h)
+*   System.Services.Dbt.pas (dbt.h)
 
 ### Windows MultiMedia (WinMM)
 *   WinApi.WinMM.DigitalV.pas (digitalv.h)
