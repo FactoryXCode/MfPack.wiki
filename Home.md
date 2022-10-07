@@ -32,18 +32,22 @@ Clients use this API to directly access the volume controls on audio endpoint de
   *   WIC API
 
 ## DirectX
-### The folllowing API's are included, to support Media Foundation.
+### The following API's are included, to support Media Foundation.
   *   D2D1 API
   *   DirectComposition API
   *   DirectWrite API
   *   DXGI API
   *   DXVA API
   *   XAudio2 API
+  *   D3D9 API
+  *   D3D11 API
+  *   D3D12 API
+
 
 ### Windows Media
-The full Windows Media Api. This API has been added to MfPack to support the Core Audio API.
+The full Windows Media API. This API has been added to MfPack to support the Core Audio API.
 
-**Note:** _Delphi's implementation (MMSystem) is just a sub-set of this Api._
+**Note:** _Delphi's implementation (MMSystem) is just a sub-set of this API._
 
 
 ### about DirectShow, DirectSound and DirectX
