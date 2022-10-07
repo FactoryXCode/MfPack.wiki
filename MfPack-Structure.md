@@ -27,7 +27,7 @@ The reason is that MIDL files are better commented. However; there should be no 
 
 To find the header and library for a specific API element, please consult the reference pages on [MFApi](https://docs.microsoft.com/en-us/windows/win32/medfound/microsoft-media-foundation-sdk) and [Header Files and System Components](https://docs.microsoft.com/en-us/windows/win32/coreaudio/header-files-and-system-components)
 
-For MfPack filelisting and location, see  [here](https://sourceforge.net/p/mfpack/wiki/MfPack%20Files/)
+For MfPack filelisting and location, see  [here](https://github.com/FactoryXCode/MfPack/wiki/MfPackX313-Files)
   
 
 **Additional Info on Helper Functions**
@@ -45,15 +45,14 @@ To be more specific, it provides support for the following:
 If the MFStartup method succeeds, MFPlat provides the following work queue functionality:
 - internally supporting I/O items (as used by the win32 file wrapper and socket libraries)
 - providing an array of multithreaded work queues with thread priority support
-- supporting work items, timer items, and wait items through the work queues
+- supporting work items, timer items and wait items through the work queues
 
 MFPlat provides helper functionality for finding and creating media transforms and media sources registered on the system, and creating and manipulating media types, though MFPlat itself cannot create the actual media nor play it back.
 
 **REMARKS:**
 
-The main root holds a directory "/Shared", this directory contains shared units used by MF, AC and WASAPI.
 Every Delphi unit has a section that contains helpers specific for the Delphi programming language.
-If, however, a helper- or utilityfunction covers more units, then this will be added in the shared 
-Delphi helper unit (MfpUtils.pas) or the MfpTypes.pas that holds shared types.
-
+If, however, a helper- or utility function covers more units, then this will be added in the shared 
+Delphi helper unit (WinApi.MediaFoundationApi.MfMetLib.pas) or the WinApi.WinApiTypes.pas that holds shared types for all Delphi versions.
+WinApi.WinApiTypes.pas is depended on WinApiTypes.inc where you en- or disable the types your Delphi version does or doesn't support.
 
