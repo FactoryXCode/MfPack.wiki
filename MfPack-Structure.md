@@ -2,12 +2,12 @@
 
 MFPack follows mainly the structures from Microsoft, [docs.microsoft.com](https://docs.microsoft.com/en-us/windows/win32/audio-and-video)
 
-In that way we broke with the tradition used by former Delphi translations, where  translations to *TDelphitype*  are abandoned. The main reason is that It makes it easier to read and interpret the issues on MSDN/ docs in relation to the Delphi translations.
-If you need a pointer to an object or want the big "T", you are free to do so.
+In that way we broke with the tradition used by former Delphi translations, where  translations to *TDelphitype*  are abandoned. The main reason is that It makes it easier to read and interpret the issues on MSDN, docs or learn, in relation to the Delphi translations.
+If you need a pointer to an object or want the fancy Delphi naming convention, you are free to do so.
 
 **MIDL**
 Most translations are translated from MIDL (Microsoft Interface Definition Language) headers.
-The reason is that MIDL files are better commented. However; there should be no difference inbetween the 2 translations (MIDL and C++), but if there are differences, the C++ headertranslation will be implemented. 
+The reason is that MIDL files are better commented. However; there should be no difference in-between the 2 translations (MIDL and C++), but if there are differences, the C++ header translation will be implemented. 
 
 
 **MFPACK DIRECTORY STRUCTURES**
