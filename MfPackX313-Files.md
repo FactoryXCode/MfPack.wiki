@@ -292,4 +292,9 @@ Every Delphi unit has a section that contains helpers specific for the Delphi pr
 If, however, a helper- or utilityfunction covers more units, then this will be added in the shared 
 Delphi helper unit (WinApi.MediaFoundationApi.MfUtils.pas) or the WinApi.MediaFoundationApi.MfTypes.pas that holds shared types.
 
+## About MFMetLib
+
+This unit contains most methods and structures generally used by Media Foundation.
+So, to prevent you to reinvent the wheel, check this unit!
+
 <>
