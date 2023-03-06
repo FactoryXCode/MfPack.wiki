@@ -259,9 +259,9 @@ consult the reference pages in the [Media Foundation Programming Reference.](htt
 *   WinApi.DirectX.D3D12Video.pas
 
 ### System
-*   System.Services.AtlThunk.pas
-*   System.Services.Avrt.pas
-*   System.Services.Dbt.pas
+*   System.Services.AtlThunk.pas (atlthunk.h)
+*   System.Services.Avrt.pas (avrt.h)
+*   System.Services.Dbt.pas (dbt.h)
 
 
 ### Libraries (see Windows SDK)
