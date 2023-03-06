@@ -7,12 +7,11 @@ Version 3.1.4 and higher
 
 Headers and libraries that define all of the Media Foundation APIs.
 
-
 To find the header and library for a specific API element,
-please consult the reference pages in the [Media Foundation Programming Reference](https://learn.microsoft.com/en-us/windows/win32/medfound/media-foundation-programming-reference) on 
-docs.microsoft.com (DMSC), [Media Foundation Headers and Libraries]https://learn.microsoft.com/en-us/windows/win32/medfound/media-foundation-headers-and-libraries and [Microsoft Media Foundation](https://learn.microsoft.com/en-us/windows/win32/medfound/microsoft-media-foundation-sdk)
-   
-
+please consult the reference pages in the 
+[Media Foundation Programming Reference](https://learn.microsoft.com/en-us/windows/win32/medfound/media-foundation-programming-reference) on 
+[Media Foundation Headers and Libraries](https://learn.microsoft.com/en-us/windows/win32/medfound/media-foundation-headers-and-libraries) and 
+[Microsoft Media Foundation](https://learn.microsoft.com/en-us/windows/win32/medfound/microsoft-media-foundation-sdk)
 
 
 # MfPack/Media Foundation units
