@@ -9,7 +9,7 @@ Headers and libraries that define all of the Media Foundation APIs.
 
 
 To find the header and library for a specific API element,
-please consult the reference pages in the [Media Foundation Programming Reference](https://docs.microsoft.com/en-us/windows/win32/medfound/media-foundation-programming-reference) on 
+please consult the reference pages in the [Media Foundation Programming Reference](https://learn.microsoft.com/en-us/windows/win32/medfound/media-foundation-programming-reference) on 
 docs.microsoft.com (DMSC), [Media Foundation Headers and Libraries]https://learn.microsoft.com/en-us/windows/win32/medfound/media-foundation-headers-and-libraries and [Microsoft Media Foundation](https://learn.microsoft.com/en-us/windows/win32/medfound/microsoft-media-foundation-sdk)
    
 
@@ -21,7 +21,7 @@ docs.microsoft.com (DMSC), [Media Foundation Headers and Libraries]https://learn
 
 This topic lists the headers and libraries that define all of the Media Foundation API's, related DirectX and ActiveX API's.
 To find the header and library for a specific API element, 
-consult the reference pages in the [Media Foundation Programming Reference.](https://docs.microsoft.com/en-us/windows/win32/medfound/media-foundation-programming-reference)
+consult the reference pages in the [Media Foundation Programming Reference.](https://learn.microsoft.com/en-us/windows/win32/medfound/media-foundation-programming-reference)
 
 
 #   Root (MfPack)
