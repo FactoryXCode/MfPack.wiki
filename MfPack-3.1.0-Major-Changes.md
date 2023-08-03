@@ -1,4 +1,4 @@
-# Major changes in MfPack version 3.1.0 Bowie.
+# Major changes in MfPack version 3.1.5 Carmel.
 
 **Unit naming convention**
 
@@ -28,6 +28,8 @@ So, if a part of the Delphi included ActiveX unit has been updated, the original
 New units in MfPack, updated to the latest SDK version are suffixed with the year of update to prevent naming clashes.
 For example: 
 Rtl/Win WinApi.StructuredQueryCondition.pas newest update is called WinApi.StructuredQueryCondition_2020.pas etc.
+
+Added hresult/errorcode lookup tools. 
 
 **Restructured package**
 
