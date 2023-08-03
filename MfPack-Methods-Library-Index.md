@@ -39,35 +39,36 @@ TMediaTypes                 Stream indentifiers
 * function CreateMediaSourceFromUrl  Create a media object from an URL (deprecated, use CreateMediaSourceFromUrl)
 * function CreateObjectFromUrlAsync  Begins an asynchronous request to create a media source or a byte stream from an URL.
 * function CreateAggregatedSource    The aggregated media source is useful for combining streams from separate media sources.
-*                                    For example, you can use it to combine a video capture source and an audio capture source.
+                                     For example, you can use it to combine a video capture source and an audio capture source.
 * function CreateVideoDeviceSource   Create a media source for the given device ID.
-*                                    Note: The application have to enumerate the device first.
+                                     Note: The application have to enumerate the device first.
 
 
 # Sink- and Sourcereaders
 
 * function CreateReaderWriter            Creates a sourcereader or sinkwriter depending on the given CLSID.
 * function CreateVideoMediaSinkActivate  Returns a video activation object that is able to render to a window or
-*                                        any other visual component that has a THandle (HWND).
+                                         any other visual component that has a THandle (HWND).
 * function CreateAudioMediaSinkActivate  Returns an audio activation object for a renderer.
 
 
 # Topologies
 
 * function CreatePlaybackTopology     Creates a playback topology from the media source.
-*                                     Pre-condition: The media source must be created already.
-*                                     - Call CreateMediaSourceFromUrl() or  CreateMediaSourceFromUrlAsync() before calling this method.
-*                                     - Create a playback topology from a media source.
+                                      Pre-condition: The media source must be created already.
+                                      - Call CreateMediaSourceFromUrl() or  CreateMediaSourceFromUrlAsync() before calling this method.
+                                      - Create a playback topology from a media source.
 * function AddBranchToPartialTopology  Adds a topology branch for one stream.
-*                                      Notes: For each stream, we must do the following:
-*                                             1. Create a source node associated with the stream.
-*                                             2. Create an output node for the renderer.
-*                                             3. Connect the two nodes.
-*                                      The media session will resolve the topology, so we do not have
-*                                      to worry about decoders or other transforms.
+                                       Notes: For each stream, we must do the following:
+                                              1. Create a source node associated with the stream.
+                                              2. Create an output node for the renderer.
+                                              3. Connect the two nodes.
+                                       The media session will resolve the topology, so we do not have
+                                       to worry about decoders or other transforms.
 * function AddBranchToPartialTopologyWithDecoder  Create the nodes and connect them.
-*                                                 This function is very similar to the function named AddBranchToPartialTopology (Creates a playback topology).
-*                                                 The only difference is that this function adds the extra node for the decoder.
+                                                  This function is very similar to the function named 
+                                                  AddBranchToPartialTopology (Creates a playback topology).
+                                                  The only difference is that this function adds the extra node for the decoder.
 * function GetPresentationDescriptorFromTopology  Given a topology, returns a pointer to the presentation descriptor.
 * function GetDurationFromTopology  Returns the duration from a topology.
 
@@ -107,31 +108,31 @@ TMediaTypes                 Stream indentifiers
 # De- & Encoders
 
 * function FindDecoderEx  This function searches for a video or audio decoder.
-*                         Asynchronous, hardware, transcode, and field-of-use decoders are excluded.
-*                         If a match is found, the code creates the first MFT in the list.
+                          Asynchronous, hardware, transcode, and field-of-use decoders are excluded.
+                          If a match is found, the code creates the first MFT in the list.
 * function FindEncoderEx  Searches for a video or audio encoder.
-*                         Asynchronous, hardware, transcode, and field-of-use encoders are excluded.
+                          Asynchronous, hardware, transcode, and field-of-use encoders are excluded.
 * function FindVideoDecoder  Searches for a video decoder, with options to include asynchronous, hardware or transcode decoders.
 * function GetDecoderCategory  Returns the MFT decoder based on the major type GUID.
 * function GetEncoderCategory  Returns the MFT encoder based on the major type GUID.
 * function FindDecoderForStream  Finds a decoder for a stream.
-*                                If the stream is not compressed, pCLSID receives the value GUID_NULL.
+                                 If the stream is not compressed, pCLSID receives the value GUID_NULL.
 * function ConfigureVideoEncoding  Configures the recordsink for video.
 * function ConfigureAudioEncoding  Configures the recordsink for audio (if an audiostream is present).
 * function SetDeviceFormat  Sets the Video Capture Format for a capture device.
-*                           Pre-condition:
-*                           - Call method EnumerateCaptureFormats first to inventarize the supported capture formats of the device.
+                            Pre-condition:
+                            - Call method EnumerateCaptureFormats first to inventarize the supported capture formats of the device.
 
-*                           To set a capture format:
-*                           1 - Get a pointer to the IMFMediaTypeHandler interface, as shown under Enumerations / function EnumerateCaptureFormats.
-*                           2 - Call IMFMediaTypeHandler.GetMediaTypeByIndex to get the desired format, specified by index.
-*                           3 - Call IMFMediaTypeHandler.SetCurrentMediaType to set the format.
-*  
-*                           If you do not set the capture format, the capturedevice will use its default format.
+                            To set a capture format:
+                            1 - Get a pointer to the IMFMediaTypeHandler interface, as shown under Enumerations / function EnumerateCaptureFormats.
+                            2 - Call IMFMediaTypeHandler.GetMediaTypeByIndex to get the desired format, specified by index.
+                            3 - Call IMFMediaTypeHandler.SetCurrentMediaType to set the format.
+   
+                            If you do not set the capture format, the capturedevice will use its default format.
 * function ListEncoders  List audio or video encoders on this system.
 * function CreateEncoderFromClsid  Create an encoder found with function ListEncoders.
 * function CreateUncompressedVideoType  This function fills in the most common information for an uncompressed video format.
-*                                       The function returns an IMFMediaType interface pointer.
+                                        The function returns an IMFMediaType interface pointer.
 *                                       You can then add additional attributes to the media type as needed.
 * function ConvertVideoTypeToUncompressedType  This funtion takes an encoded video format as input, and creates a matching uncompressed video type.
 *                                              This type would be suitable to set on an encoder or decoder.
@@ -159,17 +160,17 @@ Call IMFActivate.ActivateObject to get a pointer to the IMFMediaSource interface
 * function EnumCaptureDeviceSources This function provide the steps 1 to 3.
 * function GetCaptureDeviceCaps  Retrieves all native video formats of a device and stores them in TDevicePropertiesArray
 * function GetSupportedVideoFormats  Checks if the the formats stored in the TDevicePropertiesArray are
-*                                    supported by Media Foundation.
+                                     supported by Media Foundation.
 * function CreateCaptureDeviceInstance  This function activates a selected device stored in TDeviceProperties.
 * function EnumerateCaptureFormats  Enumerates the capture formats for a device.
-*                                   Note: See also function SetDeviceFormat
-*                                   This function returns an pointer array of IMFMediaType.
-*                                   To get the current capture device's IMFMediaSource object, call IMFCaptureSource.GetCaptureDeviceSource.
+                                    Note: See also function SetDeviceFormat
+                                    This function returns an pointer array of IMFMediaType.
+                                    To get the current capture device's IMFMediaSource object, call IMFCaptureSource.GetCaptureDeviceSource.
 * function CountTypesFromDevice  Counts mediatypes from a device
-*                                When the list index goes out of bounds, GetNativeMediaType returns MF_E_NO_MORE_TYPES.
-*                                This is not an error, but indicates the end of the list.
-*                                Set parameter MfSupportedOnly to False if you want to get the total of all native types from the device and
-*                                to True for Media Foundation supported formats.
+                                 When the list index goes out of bounds, GetNativeMediaType returns MF_E_NO_MORE_TYPES.
+                                 This is not an error, but indicates the end of the list.
+                                 Set parameter MfSupportedOnly to False if you want to get the total of all native types from the device and
+                                 to True for Media Foundation supported formats.
 * function GetGUIDNameConst  Returns the name, name of the formattag and FOURCC value of a guid.
 * function IsMfSupportedFormat  Checks if a given input subtype is supported by Media Foundation MFT. (deprecated)
 * function IsMftSupportedInputFormat  Replaces IsMfSupportedFormat
@@ -178,19 +179,19 @@ Call IMFActivate.ActivateObject to get a pointer to the IMFMediaSource interface
 # Device Loss
 
 * function RegisterForDeviceNotification  Register for Device Notification.
-*                                         Before you start capturing from a device, call the RegisterDeviceNotification
-*                                         function to register for device notifications.
-*                                         Register for the KSCATEGORY_CAPTURE device class, as shown in this function.
+                                          Before you start capturing from a device, call the RegisterDeviceNotification
+                                          function to register for device notifications.
+                                          Register for the KSCATEGORY_CAPTURE device class, as shown in this function.
 * function UnRegisterForDeviceNotification  Before an application or device is closing, unregister for device notifications.
 
 
 # Device SymLink & FriendlyName
 
 * function GetSymbolicLink  Get the Symbolic Link of the device.
-*                           Enumerate the video devices on the system, as described in Enumerating Video Capture Devices.
-*                           Choose a device from the list, and then query the activation object for the
-*                           MF_DEVSOURCE_ATTRIBUTE_SOURCE_TYPE_VIDCAP_SYMBOLIC_LINK (= default) or
-*                           MF_DEVSOURCE_ATTRIBUTE_SOURCE_TYPE_AUDCAP_SYMBOLIC_LINK attribute, as shown in this function.
+                            Enumerate the video devices on the system, as described in Enumerating Video Capture Devices.
+                            Choose a device from the list, and then query the activation object for the
+                            MF_DEVSOURCE_ATTRIBUTE_SOURCE_TYPE_VIDCAP_SYMBOLIC_LINK (= default) or
+                            MF_DEVSOURCE_ATTRIBUTE_SOURCE_TYPE_AUDCAP_SYMBOLIC_LINK attribute, as shown in this function.
 * function GetDeviceName  Get the readable name of the device.
 
 
@@ -230,17 +231,18 @@ Call IMFActivate.ActivateObject to get a pointer to the IMFMediaSource interface
 # Helper methods
 
 * function GetBitmapInfoHeaderFromMFMediaType  This function fills in a BITMAPINFOHEADER structure from a video media type.
-*                                              Note that this conversions loses some of the format information (interlacing, frame rate, extended color data).
-*                                              However, it might be useful when saving a bitmap from a video frame, for example.
-*                                              Converts a video type to a BITMAPINFO structure.
-*                                              The caller must free the structure by calling CoTaskMemFree.
+                                               Note that this conversions loses some of the
+                                               format information (interlacing, frame rate, extended color data).
+                                               However, it might be useful when saving a bitmap from a video frame, for example.
+                                               Converts a video type to a BITMAPINFO structure.
+                                               The caller must free the structure by calling CoTaskMemFree.
 * function CopyAttribute  Copies an attribute value from one attribute store to another.
 * function CloneVideoMediaType  Creates a compatible video format with a different subtype if param guidSubType <> GUID_NULL else the SubType will be the source subtype.
 * function CreatePhotoMediaType  Creates a JPEG, RGB32 or WIC GUID_ContainerFormat imagetype that is compatible with a specified video media type.
-*                                NOTE: When parameter pSubTypeGuid is wrong or not supported the result value in OnCaptureEvent.MF_CAPTURE_ENGINE_PHOTO_TAKEN will be WINCODEC_ERR_COMPONENTNOTFOUND
-*                                Valid subformats are:
-*                                  MFImageFormat_JPEG, GUID_ContainerFormatBmp, GUID_ContainerFormatJpeg etc.
-*                                WARNING: DON'T USE MFImageFormat_RGB32! (This will end with a WINCODEC_ERR_COMPONENTNOTFOUND)
+                                 NOTE: When parameter pSubTypeGuid is wrong or not supported the result value in OnCaptureEvent.MF_CAPTURE_ENGINE_PHOTO_TAKEN will be WINCODEC_ERR_COMPONENTNOTFOUND
+                                 Valid subformats are:
+                                 MFImageFormat_JPEG, GUID_ContainerFormatBmp, GUID_ContainerFormatJpeg etc.
+                                 WARNING: DON'T USE MFImageFormat_RGB32! (This will end with a WINCODEC_ERR_COMPONENTNOTFOUND)
 
 
 # Video Media Type Helpers
@@ -260,18 +262,18 @@ Call IMFActivate.ActivateObject to get a pointer to the IMFMediaSource interface
 # Others
 
 * function GetMetadata  Gets metadata from a media source or other object.
-*                       If a media source supports this interface, it must expose the interface as a service.
-*                       To get a pointer to this interface from a media source, call IMFGetService.GetService.
-*                       The service identifier is MF_METADATA_PROVIDER_SERVICE.
-*                       Other types of object can expose this interface through QueryInterface.
-*                       Use this interface to get a pointer to the IMFMetadata interface.
+                        If a media source supports this interface, it must expose the interface as a service.
+                        To get a pointer to this interface from a media source, call IMFGetService.GetService.
+                        The service identifier is MF_METADATA_PROVIDER_SERVICE.
+                        Other types of object can expose this interface through QueryInterface.
+                        Use this interface to get a pointer to the IMFMetadata interface.
 * function GetActiveStreamIndex  Returns the stream identifier from an active stream, of a given streamtype.
 * function GetStreamContents  Gets the streams information from a source  (like language, format, compression etc.)
-*                             It returns an array of the stream content values.
+                              It returns an array of the stream content values.
 
 * function GetMediaType  Returns the Major guid and compression.
 * function GetMediaDescription  Returns the mediatype associated with the Major guid.
-*                               To get the major type call function GetMediaType
+                                To get the major type call function GetMediaType
 * function GetMajorTypeDescr  Returns the name of the Majortype constant. (RTTI will not work on some Delphi versions)
 * function GetAudioFormat  Gets audio (EndPoint)device capabilities.
 * function GetAudioSubType  Gets audio stream info from a media source (IMFMediaSource).
@@ -281,8 +283,8 @@ Call IMFActivate.ActivateObject to get a pointer to the IMFMediaSource interface
 # Ducking
 
 * function SetDuckingForSystemSounds  This function gets a reference to the IAudioSessionControl2 interface and
-*                                     call its methods to determine whether the stream associated with
-*                                     the audio session is a system sound.
+                                      call its methods to determine whether the stream associated with
+                                      the audio session is a system sound.
 
 
 # Sami (.smi .sami)
@@ -305,19 +307,19 @@ Call IMFActivate.ActivateObject to get a pointer to the IMFMediaSource interface
 # Media files duration and filesize
 
 * function GetFileDuration  Getting the File Duration.
-*                           To get the duration of a media file, call the IMFSourceReader.GetPresentationAttribute method and
-*                           request the MF_PD_DURATION attribute.
+                            To get the duration of a media file, call the IMFSourceReader.GetPresentationAttribute method and
+                            request the MF_PD_DURATION attribute.
 * function GetFileSize  Gets the file size.
 
 
 # External methods
 
 * function SetForegroundWindow  Brings the thread that created the specified window into the foreground and activates the window.
-*                               Keyboard input is directed to the window, and various visual cues are changed for the user.
-*                               The system assigns a slightly higher priority to the thread that created
-*                               the foreground window than it does to other threads.
+                                Keyboard input is directed to the window, and various visual cues are changed for the user.
+                                The system assigns a slightly higher priority to the thread that created
+                                the foreground window than it does to other threads.
 * function LockSetForegroundWindow  The foreground process can call the LockSetForegroundWindow function to disable
-*                                   calls to the SetForegroundWindow function.
+                                    calls to the SetForegroundWindow function.
 
 
 # Aliases section
@@ -328,6 +330,4 @@ Call IMFActivate.ActivateObject to get a pointer to the IMFMediaSource interface
 # Misc
 
 * procedure CopyWaveFormatEx  Copies a WAVEFORMATEX structure to a WAVEFORMATEX structure pointer.
-
-
 
