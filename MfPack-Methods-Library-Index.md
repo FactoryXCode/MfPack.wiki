@@ -1,7 +1,6 @@
 The MfPack Methods Library contains lots of common used methods that can be used with Media Foundation.
 
 # Structures
-==========
 
 TMFAudioFormat              Record that holds all audioformat parameters.
 TVideoFormatInfo            Used by TDeviceProperties, holding capabillities of a video capture device.
@@ -9,40 +8,33 @@ TDeviceProperties           Used in arrays to hold capture device enum data.
 TStreamContents             Audio and video stream contents.
 
 # Enumerations
-============
 
 TMediaTypes                 Stream indentifiers
 
 # Arrays
-======
 
 TMFAudioFormatArray         Array that holds audio data (TMFAudioFormat records)
 TVideoFormatInfoArray       Array that holds retrieved capabillities records (TVideoFormatInfo records)
 TDevicePropertiesArray      Array that holds retrieved devices by name and/or index. (TDeviceProperties records)
 TStreamContentsArray        Array that holds retrieved audio and video stream contents (TStreamContents records)
 
-# Methods
-=======
+### Methods
 
 # Collections
------------
 
 function GetCollectionObject  Gets an interface pointer from a Media Foundation collection.
 
 # Events
-------
 
 function GetEventObject       Gets an object from a media event interface (IMFMediaEvent).
 
 procedure HandleMessages      Alternative for ProcessMessages.
 
 # Media Samples
--------------
 
 function CreateMediaSample   Create a sample (IMFSample) and add a buffer to it.
 
 # Media Source
-------------
 
 function CreateObjectFromUrl       Create a media object from an URL or stream. 
 
@@ -58,7 +50,7 @@ function CreateVideoDeviceSource   Create a media source for the given device ID
 
 
 # Sink- and Sourcereaders
------------------------
+
 function CreateReaderWriter            Creates a sourcereader or sinkwriter depending on the given CLSID.
 
 function CreateVideoMediaSinkActivate  Returns a video activation object that is able to render to a window or
@@ -68,7 +60,6 @@ function CreateAudioMediaSinkActivate  Returns an audio activation object for a 
 
 
 # Topologies
-----------
 
 function CreatePlaybackTopology     Creates a playback topology from the media source.
                                     Pre-condition: The media source must be created already.
@@ -93,7 +84,6 @@ function GetDurationFromTopology  Returns the duration from a topology.
 
 
 # Source nodes
-------------
 
 function AddSourceNode        Creates and initializes a source node from a MediaSource.
 
@@ -101,7 +91,6 @@ function AddSourceStreamNode  Creates and initializes a source node from a Media
 
 
 # Output nodes
-------------
 
 function AddOutputNodeA  Creates and initializes an output node from an activation object.
 
@@ -111,7 +100,6 @@ function CreateOutputNode  Creates an uotput node from a stream descriptor (IMFS
 
 
 # Transform nodes
----------------
 
 function AddTransformNodeM  Creates and initializes a transform node from an MFT (IMFTransform).
 
@@ -121,7 +109,6 @@ function AddTransformNodeA  Creates and initializes a transform node from an act
 
 
 # Seeking & Rate
---------------
 
 function DoScrub  Scrub given a period (MFTime).
 
@@ -129,7 +116,6 @@ function SetPlaybackRate  Set the playback rate within a mediasession (IMFMediaS
 
 
 # Sessions
---------
 
 function SetMediaStop  Sets the Stop Time Before Playback begins.
 
@@ -137,7 +123,6 @@ function SetMediaStopDynamic  Sets the stop time AFTER playback has started.
 
 
 # De- & Encoders
---------------
 
 function FindDecoderEx  This function searches for a video or audio decoder.
                         Asynchronous, hardware, transcode, and field-of-use decoders are excluded.
@@ -183,7 +168,6 @@ function ConvertVideoTypeToUncompressedType  This funtion takes an encoded video
 
 
 # Enumerations
-------------
 
 To enumerate the video capture devices on the system, do the following:
 Call function EnumCaptureDeviceSources with the following parameters:
@@ -229,7 +213,6 @@ function IsMftSupportedInputFormat  Replaces IsMfSupportedFormat
 
 
 # Device Loss
------------
 
 function RegisterForDeviceNotification  Register for Device Notification.
                                         Before you start capturing from a device, call the RegisterDeviceNotification
@@ -240,7 +223,6 @@ function UnRegisterForDeviceNotification  Before an application or device is clo
 
 
 # Device SymLink & FriendlyName
------------------------------
 
 function GetSymbolicLink  Get the Symbolic Link of the device.
                           Enumerate the video devices on the system, as described in Enumerating Video Capture Devices.
@@ -272,7 +254,6 @@ function FindDeviceManager  Finds the node in the topology that provides the Dir
 
 
 # Audio and video capture
------------------------
 
 function CreateVideoCaptureDevice  Creates a media source for the choosen deviceindex of the video capture device in the enumeration list.
 
@@ -284,13 +265,11 @@ function SetMaxFrameRate  Sets the maximum frame rate on the media source.
 
 
 # SAR (Streaming Audio Renderer)
-------------------------------
 
 function EnumAudioRenderingDevices  Enumerates the audio rendering devices and assigns the first device or nDevice in the list to the SAR.
 
 
 # Helper methods
---------------
 
 function GetBitmapInfoHeaderFromMFMediaType  This function fills in a BITMAPINFOHEADER structure from a video media type.
                                              Note that this conversions loses some of the format information (interlacing, frame rate, extended color data).
@@ -310,7 +289,6 @@ function CreatePhotoMediaType  Creates a JPEG, RGB32 or WIC GUID_ContainerFormat
 
 
 # Video Media Type Helpers
-------------------------
 
 function GetFrameRate  Helper function to get the frame rate from a video media type.
 
@@ -335,7 +313,6 @@ function SetPixelAspectRatio  Helper function to set the pixel aspect ratio on a
 function SetOutputRectangleAspectRatio  Helper function to specify whether to pad a video image so that it fits within a specified aspect ratio.
 
 # Others
-------
 
 function GetMetadata  Gets metadata from a media source or other object.
                       If a media source supports this interface, it must expose the interface as a service.
@@ -365,7 +342,6 @@ function GetWinAudioEncoderFormats  Gets the Windows supported audio encoder for
 
 
 # Ducking
--------
 
 function SetDuckingForSystemSounds  This function gets a reference to the IAudioSessionControl2 interface and
                                     call its methods to determine whether the stream associated with
@@ -373,7 +349,6 @@ function SetDuckingForSystemSounds  This function gets a reference to the IAudio
 
 
 # Sami (.smi .sami)
------------------
 
  Synchronized Accessible Media Interchange (SAMI) is a format for adding captions to digital media.
  The captions are stored in a separate text file with the file name extension .smi or .sami.
@@ -391,7 +366,6 @@ function SetDuckingForSystemSounds  This function gets a reference to the IAudio
 
 
 # Media files duration and filesize
----------------------------------
 
 function GetFileDuration  Getting the File Duration.
                           To get the duration of a media file, call the IMFSourceReader.GetPresentationAttribute method and
@@ -401,7 +375,6 @@ function GetFileSize  Gets the file size.
 
 
 # External methods
-----------------
 
 function SetForegroundWindow  Brings the thread that created the specified window into the foreground and activates the window.
                               Keyboard input is directed to the window, and various visual cues are changed for the user.
@@ -413,13 +386,11 @@ function LockSetForegroundWindow  The foreground process can call the LockSetFor
 
 
 # Aliases section
----------------
 
 CreateVideoCaptureDeviceBySymolicLink  Renamed function and procedures for backward compatibility
 
 
 # Misc
-----
 
 procedure CopyWaveFormatEx  Copies a WAVEFORMATEX structure to a WAVEFORMATEX structure pointer.
 
