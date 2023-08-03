@@ -2,10 +2,10 @@ The MfPack Methods Library contains lots of common used methods that can be used
 
 # Structures
 
-* TMFAudioFormat              Record that holds all audioformat parameters.
-* TVideoFormatInfo            Used by TDeviceProperties, holding capabillities of a video capture device.
-* TDeviceProperties           Used in arrays to hold capture device enum data.
-* TStreamContents             Audio and video stream contents.
+* TMFAudioFormat              _Record that holds all audioformat parameters._
+* TVideoFormatInfo            _Used by TDeviceProperties, holding capabillities of a video capture device._
+* TDeviceProperties           _Used in arrays to hold capture device enum data._
+* TStreamContents             _Audio and video stream contents._
 
 # Enumerations
 
@@ -133,9 +133,9 @@ TMediaTypes                 Stream indentifiers
 * function CreateEncoderFromClsid  Create an encoder found with function ListEncoders.
 * function CreateUncompressedVideoType  This function fills in the most common information for an uncompressed video format.
                                         The function returns an IMFMediaType interface pointer.
-*                                       You can then add additional attributes to the media type as needed.
+                                        You can then add additional attributes to the media type as needed.
 * function ConvertVideoTypeToUncompressedType  This funtion takes an encoded video format as input, and creates a matching uncompressed video type.
-*                                              This type would be suitable to set on an encoder or decoder.
+                                               This type would be suitable to set on an encoder or decoder.
 
 
 # Enumerations
