@@ -188,7 +188,7 @@ Call **IMFActivate.ActivateObject** to get a pointer to the IMFMediaSource inter
 # Device SymLink & FriendlyName
 
 * **function GetSymbolicLink**  Get the Symbolic Link of the device.
-                            Enumerate the video devices on the system, as described in Enumerating Video Capture Devices.
+                            Enumerate the video devices on the system, as described in [Enumerating Video Capture Devices.](https://learn.microsoft.com/en-us/windows/win32/medfound/enumerating-video-capture-devices)
                             Choose a device from the list, and then query the activation object for the
                             MF_DEVSOURCE_ATTRIBUTE_SOURCE_TYPE_VIDCAP_SYMBOLIC_LINK (= default) or
                             MF_DEVSOURCE_ATTRIBUTE_SOURCE_TYPE_AUDCAP_SYMBOLIC_LINK attribute, as shown in this function.
@@ -197,20 +197,20 @@ Call **IMFActivate.ActivateObject** to get a pointer to the IMFMediaSource inter
 
 ##  Enable Video Acceleration
 
-    Adds an audio or video decoder to a topology (applies only to video decoders).
-    To get the best performance for video playback, you should enable
-    DirectX Video Acceleration (DXVA) if the video decoder supports it.
-    Usually this step is performed by the topology loader, but if you add the decoder to
-    the topology manually, then you must perform this step yourself.
-    As a precondition for this step, all output nodes in the topology must be bound to media sinks.
-    For more information, see [Binding Output Nodes to Media Sinks.](https://learn.microsoft.com/en-us/windows/win32/medfound/binding-output-nodes-to-media-sinks)
+Adds an audio or video decoder to a topology (applies only to video decoders).
+To get the best performance for video playback, you should enable
+DirectX Video Acceleration (DXVA) if the video decoder supports it.
+Usually this step is performed by the topology loader, but if you add the decoder to
+the topology manually, then you must perform this step yourself.
+As a precondition for this step, all output nodes in the topology must be bound to media sinks.
+For more information, see [Binding Output Nodes to Media Sinks.](https://learn.microsoft.com/en-us/windows/win32/medfound/binding-output-nodes-to-media-sinks)
 
-    First, find the object in the topology that hosts the Direct3D device manager.
-    To do so, get the object pointer from each node and query the object for the
-    IDirect3DDeviceManager9 service.
-    Typically the enhanced video renderer (EVR) serves this role.
-   
-    The following function shows a function that finds the device manager:
+First, find the object in the topology that hosts the Direct3D device manager.
+To do so, get the object pointer from each node and query the object for the
+IDirect3DDeviceManager9 service.
+Typically the enhanced video renderer (EVR) serves this role.
+
+The following function shows a function that finds the device manager:
 
 * **function FindDeviceManager**  Finds the node in the topology that provides the Direct3D device manager.
 
