@@ -203,7 +203,7 @@ Call **IMFActivate.ActivateObject** to get a pointer to the IMFMediaSource inter
     Usually this step is performed by the topology loader, but if you add the decoder to
     the topology manually, then you must perform this step yourself.
     As a precondition for this step, all output nodes in the topology must be bound to media sinks.
-    For more information, see Binding Output Nodes to Media Sinks.
+    For more information, see [Binding Output Nodes to Media Sinks.](https://learn.microsoft.com/en-us/windows/win32/medfound/binding-output-nodes-to-media-sinks)
 
     First, find the object in the topology that hosts the Direct3D device manager.
     To do so, get the object pointer from each node and query the object for the
