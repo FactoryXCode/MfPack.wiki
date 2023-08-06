@@ -1,6 +1,6 @@
-The MfPack Methods Library contains lots of common used methods that can be used with Media Foundation.
+_**The MfPack Methods Library (WinApi.MediaFoundationApi.MfMetLib.pas) contains lots of methods that can be used with Media Foundation.**_
 
-# Structures
+## Structures
 
 * **TMFAudioFormat**              Record that holds all audioformat parameters.
 * **TVideoFormatInfo**            Used by TDeviceProperties, holding capabillities of a video capture device.
@@ -9,7 +9,7 @@ The MfPack Methods Library contains lots of common used methods that can be used
 
 ## Enumerations
 
-## **TMediaTypes**                 Stream indentifiers
+* **TMediaTypes**                 Stream indentifiers
 
 ## Arrays
 
