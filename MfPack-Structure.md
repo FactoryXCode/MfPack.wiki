@@ -1,6 +1,6 @@
 **Structure of MfPack**
 
-MFPack follows mainly the structures from Microsoft, [docs.microsoft.com](https://docs.microsoft.com/en-us/windows/win32/audio-and-video)
+MFPack follows mainly the structures from Microsoft, [Microsoft | Learn Documentation](https://learn.microsoft.com/en-us/windows/win32/audio-and-video)
 
 In that way we broke with the tradition used by former Delphi translations, where  translations to *TDelphitype*  are abandoned. The main reason is that It makes it easier to read and interpret the issues on MSDN, docs or learn, in relation to the Delphi translations.
 If you need a pointer to an object or want the fancy Delphi naming convention, you are free to do so.
@@ -25,9 +25,9 @@ The reason is that MIDL files are better commented. However; there should be no 
 
 
 
-To find the header and library for a specific API element, please consult the reference pages on [MFApi](https://docs.microsoft.com/en-us/windows/win32/medfound/microsoft-media-foundation-sdk) and [Header Files and System Components](https://docs.microsoft.com/en-us/windows/win32/coreaudio/header-files-and-system-components)
+To find the header and library for a specific API element, please consult the reference pages on [Microsoft | Learn Documentation](https://learn.microsoft.com/en-us/windows/win32/medfound/microsoft-media-foundation-sdk) and [Header Files and System Components](https://learn.microsoft.com/en-us/windows/win32/coreaudio/header-files-and-system-components)
 
-For MfPack filelisting and location, see  [here](https://github.com/FactoryXCode/MfPack/wiki/MfPackX313-Files)
+For MfPack filelisting and location, see  [here](https://github.com/FactoryXCode/MfPack/wiki/MfPackX315-Files)
   
 
 **Additional Info on Helper Functions**
