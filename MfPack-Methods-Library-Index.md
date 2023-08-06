@@ -195,8 +195,8 @@ Call **IMFActivate.ActivateObject** to get a pointer to the IMFMediaSource inter
 * **function GetDeviceName**  Get the readable name of the device.
 
 
- Enable Video Acceleration
- -------------------------
+##  Enable Video Acceleration
+
     Adds an audio or video decoder to a topology (applies only to video decoders).
     To get the best performance for video playback, you should enable
     DirectX Video Acceleration (DXVA) if the video decoder supports it.
