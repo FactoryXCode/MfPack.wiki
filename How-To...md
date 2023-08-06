@@ -25,6 +25,6 @@
 Copy a new toolversion to ..MfPack\Tools\MicrosoftErrorLookupTool and adjust the WIN_ERROR_LOOKUP_TOOL constant in
 the WinApi.Dbg.WinHResultTools.pas unit.
 3. To integrate the lookuptool in your code, use ..\MfPack\src\debug\WinApi.Dbg.WinHResultTools.pas.
-4 If you want to run the lookup tool independedly from your code and also want a visual interface, 
+4. If you want to run the lookup tool independedly from your code and also want a visual interface, 
 you can compile ..\MfPack\Tools\WinHResultTools.dpr to create a stand alone lookup app.
 
