@@ -7,33 +7,33 @@ The MfPack Methods Library contains lots of common used methods that can be used
 * **TDeviceProperties**           Used in arrays to hold capture device enum data.
 * **TStreamContents**             Audio and video stream contents.
 
-# Enumerations
+## Enumerations
 
-# **TMediaTypes**                 Stream indentifiers
+## **TMediaTypes**                 Stream indentifiers
 
-# Arrays
+## Arrays
 
 * **TMFAudioFormatArray**         Array that holds audio data (TMFAudioFormat records)
 * **TVideoFormatInfoArray**       Array that holds retrieved capabillities records (TVideoFormatInfo records)
 * **TDevicePropertiesArray**      Array that holds retrieved devices by name and/or index. (TDeviceProperties records)
 * **TStreamContentsArray**        Array that holds retrieved audio and video stream contents (TStreamContents records)
 
-### Methods
+# Methods
 
-# Collections
+## Collections
 
 * **function GetCollectionObject**  Gets an interface pointer from a Media Foundation collection.
 
-# Events
+## Events
 
 * **function GetEventObject**       Gets an object from a media event interface (IMFMediaEvent).
 * **procedure HandleMessages**      Alternative for ProcessMessages.
 
-# Media Samples
+## Media Samples
 
 * **function CreateMediaSample**   Create a sample (IMFSample) and add a buffer to it.
 
-# Media Source
+## Media Source
 
 * **function CreateObjectFromUrl**       Create a media object from an URL or stream. 
 * **function CreateMediaSourceFromUrl**  Create a media object from an URL (deprecated, use CreateMediaSourceFromUrl)
@@ -44,7 +44,7 @@ The MfPack Methods Library contains lots of common used methods that can be used
                                      Note: The application have to enumerate the device first.
 
 
-# Sink- and Sourcereaders
+## Sink- and Sourcereaders
 
 * **function CreateReaderWriter**            Creates a sourcereader or sinkwriter depending on the given CLSID.
 * **function CreateVideoMediaSinkActivate**  Returns a video activation object that is able to render to a window or
@@ -79,33 +79,33 @@ The MfPack Methods Library contains lots of common used methods that can be used
 * **function AddSourceStreamNode**  Creates and initializes a source node from a MediaSource.
 
 
-# Output nodes
+## Output nodes
 
 * **function AddOutputNodeA**  Creates and initializes an output node from an activation object.
 * **function AddOutputNodeS**  Creates and initializes an output node from a stream sink.
 * **function CreateOutputNode**  Creates an uotput node from a stream descriptor (IMFStreamDescriptor).
 
 
-# Transform nodes
+## Transform nodes
 
 * **function AddTransformNodeM**  Creates and initializes a transform node from an MFT (IMFTransform).
 * **function AddTransformNodeC**  Creates and initializes a transform node from a CLSID.
 * **function AddTransformNodeA**  Creates and initializes a transform node from an activation object (IMFActivate).
 
 
-# Seeking & Rate
+## Seeking & Rate
 
 * **function DoScrub**  Scrub given a period (MFTime).
 * **function SetPlaybackRate**  Set the playback rate within a mediasession (IMFMediaSession).
 
 
-# Sessions
+## Sessions
 
 * **function SetMediaStop**  Sets the Stop Time Before Playback begins.
 * **function SetMediaStopDynamic**  Sets the stop time AFTER playback has started.
 
 
-# De- & Encoders
+## De- & Encoders
 
 * **function FindDecoderEx**  This function searches for a video or audio decoder.
                           Asynchronous, hardware, transcode, and field-of-use decoders are excluded.
@@ -138,7 +138,7 @@ The MfPack Methods Library contains lots of common used methods that can be used
                                                This type would be suitable to set on an encoder or decoder.
 
 
-# Enumerations
+## Enumerations
 
 To enumerate the video capture devices on the system, do the following:
 Call function EnumCaptureDeviceSources with the following parameters:
@@ -176,7 +176,7 @@ Call **IMFActivate.ActivateObject** to get a pointer to the IMFMediaSource inter
 * **function IsMftSupportedInputFormat**  Replaces IsMfSupportedFormat
 
 
-# Device Loss
+## Device Loss
 
 * **function RegisterForDeviceNotification**  Register for Device Notification.
                                           Before you start capturing from a device, call the RegisterDeviceNotification
@@ -185,7 +185,7 @@ Call **IMFActivate.ActivateObject** to get a pointer to the IMFMediaSource inter
 * **function UnRegisterForDeviceNotification**  Before an application or device is closing, unregister for device notifications.
 
 
-# Device SymLink & FriendlyName
+## Device SymLink & FriendlyName
 
 * **function GetSymbolicLink**  Get the Symbolic Link of the device.
 Enumerate the video devices on the system, as described in [Enumerating Video Capture Devices.](https://learn.microsoft.com/en-us/windows/win32/medfound/enumerating-video-capture-devices)
@@ -215,7 +215,7 @@ The following function shows a function that finds the device manager:
 * **function FindDeviceManager**  Finds the node in the topology that provides the Direct3D device manager.
 
 
-# Audio and video capture
+## Audio and video capture
 
 * **function CreateVideoCaptureDevice**  Creates a media source for the choosen deviceindex of the video capture device in the enumeration list.
 * **function CreateAudioCaptureDevice**  Takes an audio endpoint ID and creates a media source.
@@ -223,7 +223,7 @@ The following function shows a function that finds the device manager:
 * **function SetMaxFrameRate**  Sets the maximum frame rate on the media source.
 
 
-# SAR (Streaming Audio Renderer)
+## SAR (Streaming Audio Renderer)
 
 * **function EnumAudioRenderingDevices**  Enumerates the audio rendering devices and assigns the first device or nDevice in the list to the SAR.
 
@@ -245,7 +245,7 @@ The following function shows a function that finds the device manager:
                                  WARNING: DON'T USE MFImageFormat_RGB32! (This will end with a WINCODEC_ERR_COMPONENTNOTFOUND)
 
 
-# Video Media Type Helpers
+## Video Media Type Helpers
 
 * **function GetFrameRate**  Helper function to get the frame rate from a video media type.
 * **function SetFrameRate**  Helper function to set the frame rate on a video media type.
@@ -259,7 +259,7 @@ The following function shows a function that finds the device manager:
 * **function SetPixelAspectRatio**  Helper function to set the pixel aspect ratio on a video media type.
 * **function SetOutputRectangleAspectRatio**  Helper function to specify whether to pad a video image so that it fits within a specified aspect ratio.
 
-# Others
+## Others
 
 * **function GetMetadata**  Gets metadata from a media source or other object.
                         If a media source supports this interface, it must expose the interface as a service.
@@ -280,14 +280,14 @@ The following function shows a function that finds the device manager:
 * **function GetWinAudioEncoderFormats**  Gets the Windows supported audio encoder formats (MFT's).
 
 
-# Ducking
+## Ducking
 
 * **function SetDuckingForSystemSounds**  This function gets a reference to the IAudioSessionControl2 interface and
                                       call its methods to determine whether the stream associated with
                                       the audio session is a system sound.
 
 
-# Sami (.smi .sami)
+## Sami (.smi .sami)
 
  Synchronized Accessible Media Interchange (SAMI) is a format for adding captions to digital media.
  The captions are stored in a separate text file with the file name extension .smi or .sami.
@@ -304,7 +304,7 @@ The following function shows a function that finds the device manager:
  * **function SetSAMIStyleByIndex** This function sets the current SAMI style, specified by an index.
 
 
-# Media files duration and filesize
+## Media files duration and filesize
 
 * **function GetFileDuration**  Getting the File Duration.
                             To get the duration of a media file, call the IMFSourceReader.GetPresentationAttribute method and
@@ -312,7 +312,7 @@ The following function shows a function that finds the device manager:
 * **function GetFileSize**  Gets the file size.
 
 
-# External methods
+## External methods
 
 * **function SetForegroundWindow**  Brings the thread that created the specified window into the foreground and activates the window.
                                 Keyboard input is directed to the window, and various visual cues are changed for the user.
@@ -322,12 +322,12 @@ The following function shows a function that finds the device manager:
                                     calls to the SetForegroundWindow function.
 
 
-# Aliases section
+## Aliases section
 
 * **CreateVideoCaptureDeviceBySymolicLink**  Renamed function and procedures for backward compatibility
 
 
-# Misc
+## Misc
 
 * **procedure CopyWaveFormatEx**  Copies a WAVEFORMATEX structure to a WAVEFORMATEX structure pointer.
 
