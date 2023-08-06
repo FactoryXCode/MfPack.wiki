@@ -188,10 +188,10 @@ Call **IMFActivate.ActivateObject** to get a pointer to the IMFMediaSource inter
 # Device SymLink & FriendlyName
 
 * **function GetSymbolicLink**  Get the Symbolic Link of the device.
-                            Enumerate the video devices on the system, as described in [Enumerating Video Capture Devices.](https://learn.microsoft.com/en-us/windows/win32/medfound/enumerating-video-capture-devices)
-                            Choose a device from the list, and then query the activation object for the
-                            MF_DEVSOURCE_ATTRIBUTE_SOURCE_TYPE_VIDCAP_SYMBOLIC_LINK (= default) or
-                            MF_DEVSOURCE_ATTRIBUTE_SOURCE_TYPE_AUDCAP_SYMBOLIC_LINK attribute, as shown in this function.
+Enumerate the video devices on the system, as described in [Enumerating Video Capture Devices.](https://learn.microsoft.com/en-us/windows/win32/medfound/enumerating-video-capture-devices)
+Choose a device from the list, and then query the activation object for the
+MF_DEVSOURCE_ATTRIBUTE_SOURCE_TYPE_VIDCAP_SYMBOLIC_LINK (= default) or
+MF_DEVSOURCE_ATTRIBUTE_SOURCE_TYPE_AUDCAP_SYMBOLIC_LINK attribute, as shown in this function.
 * **function GetDeviceName**  Get the readable name of the device.
 
 
