@@ -132,15 +132,41 @@ _**The MfPack Methods Library (WinApi.MediaFoundationApi.MfMetLib.pas) contains 
 `function FindDecoderEx`  This function searches for a video or audio decoder.
                           Asynchronous, hardware, transcode, and field-of-use decoders are excluded.
                           If a match is found, the code creates the first MFT in the list.
+                          **This function is superseded by function GetCodec.**
 
 `function FindEncoderEx`  Searches for a video or audio encoder.
                           Asynchronous, hardware, transcode, and field-of-use encoders are excluded.
+                          **This function is superseded by function GetCodec.**
 
 `function FindVideoDecoder`  Searches for a video decoder, with options to include asynchronous, hardware or transcode decoders.
+                             **This function is superseded by function GetCodec.**
+
+`function GetDecoderCategory`  Returns the MFT decoder based on the major type GUID.
+
+`function EnumMft`  Enumerates mft's by category and returns an array of IMFActivate pointers.
+
+`function GetMftEnumInfo`  Find the in- and outputs of a MFTclsid (for example CLSID_CMSH264EncoderMFT).
+
+`function GetCodec`  Searches for a codec (encoder or decoder), with options to include asynchronous, hardware,
+                     or transcode decoders, majortype and category. See: MFT_ENUM_FLAG
+                     For info for parameter mftRegisterTypeInfo.guidMajorType 
+                     See: [Media Type Guids](https://learn.microsoft.com/en-us/windows/win32/medfound/media-type-guids)
+                     For info for parameter mftRegisterTypeInfo.guidSubtype 
+                     See: [Video Subtype Guids](https://learn.microsoft.com/en-us/windows/win32/medfound/video-subtype-guids)
+                          [Audio Subtype Guids](https://learn.microsoft.com/en-us/windows/win32/medfound/audio-subtype-guids)
+                     Valid value for parameter mftCategory: MFT_CATEGORY_VIDEO_ENCODER, MFT_CATEGORY_VIDEO_DECODER,
+                     MFT_CATEGORY_AUDIO_ENCODER or MFT_CATEGORY_AUDIO_DECODER.
+                     The value for parameter selIndex is 0 by default, which means the function will select the first mft in the list.
+                     If you want another fmt, you should call function EnumMft prior to this function to determine the mft from the list.
+                     
+                     Parameters mftRegisterTypeInput and mftRegisterTypeOutput values can be retrieved by calling function GetMftEnumInfo prior
+                     to calling this function. One or both parameters can be nil. If nil, all input or/and output types are matched.
 
 `function GetDecoderCategory`  Returns the MFT decoder based on the major type GUID.
 
 `function GetEncoderCategory`  Returns the MFT encoder based on the major type GUID.
+
+`function GetMftCategories`  Returns an array of MFT guids, guid names and mft descriptions.
 
 `function FindDecoderForStream`  Finds a decoder for a stream.
                                  If the stream is not compressed, pCLSID receives the value GUID_NULL.
@@ -336,6 +362,8 @@ The following function shows a function that finds the device manager:
 
 `function GetMediaType`  Returns the Major guid and compression.
 
+`function IsMajorType`  Check if a given guid is a major type. Returns True or False.
+
 `function GetMediaDescription`  Returns the mediatype associated with the Major guid.
                                 To get the major type call function GetMediaType.
 
@@ -346,6 +374,10 @@ The following function shows a function that finds the device manager:
 `function GetAudioSubType`  Gets audio stream info from a media source (IMFMediaSource).
 
 `function GetWinAudioEncoderFormats`  Gets the Windows supported audio encoder formats (MFT's).
+
+'function AttributeGetString'  Helper function to get an attribute whose value is a string.
+                               For example: To get the MFT friendly name use MFT_FRIENDLY_NAME_Attribute.
+                               This is an overloaded function to use IMFAttributes or IMFActivate as in parameter.
 
 
 ## Ducking
