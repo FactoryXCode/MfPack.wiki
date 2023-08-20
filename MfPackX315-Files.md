@@ -61,6 +61,7 @@ consult the reference pages in the [Media Foundation Programming Reference.](htt
 *   WinApi.MediaFoundationApi.MfApi.pas (MfApi.h)
 *   WinApi.MediaFoundationApi.MfCaptureEngine.pas (MfCaptureEngine.h)
 *   WinApi.MediaFoundationApi.MfContentDecryptionModule.pas (MfContentDecryptionModule.h)
+*   WinApi.MediaFoundationApi.MfD3D12 (mfd3d12.h)
 *   WinApi.MediaFoundationApi.Mferror.pas (Mferror.h)
 *   WinApi.MediaFoundationApi.MfIdl.pas (MfIdl.h)
 *   WinApi.MediaFoundationApi.MfMediaCapture.pas (MfMediaCapture.h)
@@ -244,20 +245,20 @@ consult the reference pages in the [Media Foundation Programming Reference.](htt
 *   WinApi.DirectX.D3D9Types.pas (d3d9types.h)
 
 ### D3D11
-*   WinApi.DirectX.D3D11.pas
-*   WinApi.DirectX.D3D11Shader.pas
-*   WinApi.DirectX.D3D11_1.pas
-*   WinApi.DirectX.D3D11_2.pas
-*   WinApi.DirectX.D3D11_3.pas
-*   WinApi.DirectX.D3D11_4.pas
+*   WinApi.DirectX.D3D11.pas (D3D11.h)
+*   WinApi.DirectX.D3D11Shader.pas (D3D11Shader.h)
+*   WinApi.DirectX.D3D11_1.pas (D3D11_1.h)
+*   WinApi.DirectX.D3D11_2.pas (D3D11_2.h)
+*   WinApi.DirectX.D3D11_3.pas (D3D11_3.h)
+*   WinApi.DirectX.D3D11_4.pas (D3D11_4.4)
 
 ### D3D12
-*   WinApi.DirectX.D3D11on12.pas
-*   Winapi.DirectX.D3D12.pas
-*   WinApi.DirectX.D3D12Compatibility.pas
-*   WinApi.DirectX.D3D12SDKLayers.pas
-*   WinApi.DirectX.D3D12Shader.pas
-*   WinApi.DirectX.D3D12Video.pas
+*   WinApi.DirectX.D3D11on12.pas (D3D11on12.h)
+*   Winapi.DirectX.D3D12.pas (D3D12.h)
+*   WinApi.DirectX.D3D12Compatibility.pas (D3D12Compatibility.h)
+*   WinApi.DirectX.D3D12SDKLayers.pas (D3D12SDKLayers.h)
+*   WinApi.DirectX.D3D12Shader.pas (D3D12Shader.h)
+*   WinApi.DirectX.D3D12Video.pas (D3D12Video.h)
 
 ### Debug
 *   WinApi.Dbg.D3DError.pas (d3derror.h)
