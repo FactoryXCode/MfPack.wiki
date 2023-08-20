@@ -3,7 +3,7 @@
 The complete file listing of MfPack.
 
 MfPack - Media Foundation headers
-Version 3.0.0 and higher
+Version 3.1.5 and higher
 
 Headers and libraries that define all of the Media Foundation APIs.
 
