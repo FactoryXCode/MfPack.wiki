@@ -346,6 +346,13 @@ The following function shows a function that finds the device manager:
 
 `function SetOutputRectangleAspectRatio`  Helper function to specify whether to pad a video image so that it fits within a specified aspect ratio.
 
+`function GetVideoDisplayArea`  Gets display area from a media type.
+
+`function CorrectAspectRatio`  Convert a rectangle from one pixel aspect ratio (PAR) to another, while preserving the picture aspect ratio.
+
+`function LetterBoxRect`  Calculates the letterbox area, given a source and destination rectangle.
+                          It is assumed that both rectangles have the same PAR.
+
 ## Others
 
 `function GetMetadata`  Gets metadata from a media source or other object.
