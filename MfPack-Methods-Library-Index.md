@@ -171,6 +171,8 @@ _**The MfPack Methods Library (WinApi.MediaFoundationApi.MfMetLib.pas) contains 
 `function FindDecoderForStream`  Finds a decoder for a stream.
                                  If the stream is not compressed, pCLSID receives the value GUID_NULL.
 
+`function ConfigureVideoEncoding`  Creates a transcode profile for the given params mfAudioFormat and mfTranscodeContainerType.
+
 `function ConfigureVideoEncoding`  Configures the recordsink for video.
 
 `function ConfigureAudioEncoding`  Configures the recordsink for audio (if an audiostream is present).
