@@ -124,6 +124,7 @@ _**The MfPack Methods Library (WinApi.MediaFoundationApi.MfMetLib.pas) contains 
 ## Sessions
 
 `function SetMediaStop`  Sets the Stop Time Before Playback begins.
+
 `function SetMediaStopDynamic`  Sets the stop time AFTER playback has started.
 
 
