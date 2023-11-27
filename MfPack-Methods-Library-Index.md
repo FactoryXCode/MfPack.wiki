@@ -197,7 +197,7 @@ _**The MfPack Methods Library (WinApi.MediaFoundationApi.MfMetLib.pas) contains 
                                         The function returns an IMFMediaType interface pointer.
                                         You can then add additional attributes to the media type as needed.
 
-`function ConvertVideoTypeToUncompressedType`  This funtion takes an encoded video format as input, and creates a matching uncompressed video type.
+`function ConvertVideoTypeToUncompressedType`  This function takes an encoded video format as input, and creates a matching uncompressed video type.
                                                This type would be suitable to set on an encoder or decoder.
 
 
