@@ -385,7 +385,7 @@ The following function shows a function that finds the device manager:
 
 `function GetWinAudioEncoderFormats`  Gets the Windows supported audio encoder formats (MFT's).
 
-'function AttributeGetString'  Helper function to get an attribute whose value is a string.
+`function AttributeGetString`  Helper function to get an attribute whose value is a string.
                                For example: To get the MFT friendly name use MFT_FRIENDLY_NAME_Attribute.
                                This is an overloaded function to use IMFAttributes or IMFActivate as in parameter.
 
