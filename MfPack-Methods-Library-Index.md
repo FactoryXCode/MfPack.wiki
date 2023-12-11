@@ -443,3 +443,5 @@ The following function shows a function that finds the device manager:
 
 `procedure CopyWaveFormatEx`  Copies a WAVEFORMATEX structure to a WAVEFORMATEX structure pointer.
 
+`procedure GetSpeakerLayOut`  Get the assignment of audio channels to speaker positions and name, from a given MF_MT_AUDIO_CHANNEL_MASK attribute.
+
