@@ -34,6 +34,7 @@ Added hresult/errorcode lookup tools.
 **Restructured package**
 
 Added "Packages", "Samples" and "Sandbox" to the map-structure.
+Added "Debug" to the "src" map-structure.
 
 **Notes**
 
