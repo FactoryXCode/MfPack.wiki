@@ -140,6 +140,9 @@ consult the reference pages in the [Media Foundation Programming Reference.](htt
 *   WinApi.WinMM.MMSystem.pas (mmsystem.h)
 *   WinApi.WinMM.MCIApi.pas (mciapi.h)
 
+### MFPack additions
+*  WinApi.HResultTools.pas
+
  
 ### MPEG2
 *   WinApi.Mpeg2Bits.pas (mpeg2bits.h)
@@ -260,13 +263,17 @@ consult the reference pages in the [Media Foundation Programming Reference.](htt
 *   WinApi.DirectX.D3D12Shader.pas (D3D12Shader.h)
 *   WinApi.DirectX.D3D12Video.pas (D3D12Video.h)
 
-### Debug
-*   WinApi.Dbg.D3DError.pas (d3derror.h)
-*   WinApi.Dbg.WinError32.pas (winerror.h)
-*   WinApi.Dbg.WinFacility.pas (-)
-*   WinApi.Dbg.WinHResult.pas (-)
-*   WinApi.Dbg.WinHResultTools.pas (main)
-*   WinApi.Dbg.WinMfError.pas (mferror.h)
+
+## Debug units
+*  WinApi.Dbg.D3DError.pas
+*  WinApi.Dbg.WinError32.pas
+*  WinApi.Dbg.WinFacility.pas
+*  WinApi.Dbg.WinHResult.pas
+*  WinApi.Dbg.WinHResultTools.pas
+*  WinApi.Dbg.WinMfError.pas
+*  WinApi.Dbg.StiErr.pas
+*  WinApi.Dbg.MFTUtils.pas
+
 
 ### Libraries (see Windows SDK)
 ===============================================
@@ -295,7 +302,7 @@ Note: Since the latest RS5 update, the minimum required Windows version is Vista
 
 ## REMARKS:
 
-The main root holds a directory "/src", this directory contains all units used by Media Foundation,
+The main root holds a directory "\src", this directory contains all units used by Media Foundation,
 Audio Core and DirectX.
 Every Delphi unit has a section that contains helpers specific for the Delphi programming language.
 If, however, a helper- or utilityfunction covers more units, then this will be added in the shared 
