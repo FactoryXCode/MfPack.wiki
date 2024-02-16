@@ -80,6 +80,7 @@ consult the reference pages in the [Media Foundation Programming Reference.](htt
 *   WinApi.MediaFoundationApi.MfMetLib.pas
 *   WinApi.MediaFoundationApi.MfUtils.pas
 
+
 ### Shared files
 *   WinApi.ActiveX.OaIdl.pas (oaidl.h)
 *   WinApi.ActiveX.ObjBase.pas (objbase.h)
@@ -141,8 +142,8 @@ consult the reference pages in the [Media Foundation Programming Reference.](htt
 *   WinApi.WinMM.MCIApi.pas (mciapi.h)
 
 ### MFPack additions
-*  WinApi.HResultTools.pas
-
+*   WinApi.HResultTools.pas
+*   WinApi.MfPack.VideoStandardsCheat.pas
  
 ### MPEG2
 *   WinApi.Mpeg2Bits.pas (mpeg2bits.h)
@@ -264,7 +265,7 @@ consult the reference pages in the [Media Foundation Programming Reference.](htt
 *   WinApi.DirectX.D3D12Video.pas (D3D12Video.h)
 
 
-## Debug units
+## Debug helper units
 *  WinApi.Dbg.D3DError.pas
 *  WinApi.Dbg.WinError32.pas
 *  WinApi.Dbg.WinFacility.pas
