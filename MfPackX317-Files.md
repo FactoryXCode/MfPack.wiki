@@ -25,11 +25,11 @@ consult the reference pages in the [Media Foundation Programming Reference.](htt
 
 
 #   Root (MfPack)
-* Readme1st.txt
-* Readme_mfpack.txt
 * About.txt
 * License.txt
 * Mozilla Public License, version 2.0.pdf
+* Readme.md
+* readme1st.txt
 
 #   Packages
 * MfPackX317.dpk  
