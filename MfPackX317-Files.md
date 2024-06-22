@@ -3,7 +3,7 @@
 The complete file listing of MfPack.
 
 MfPack - Media Foundation headers
-Version 3.1.6 and higher
+Version 7and higher
 
 Headers and libraries that define all of the Media Foundation APIs.
 
@@ -144,6 +144,7 @@ consult the reference pages in the [Media Foundation Programming Reference.](htt
 ### MFPack additions
 *   WinApi.HResultTools.pas
 *   WinApi.MfPack.VideoStandardsCheat.pas
+*   MfPack.AudioLatencyTool.pas
  
 ### MPEG2
 *   WinApi.Mpeg2Bits.pas (mpeg2bits.h)
