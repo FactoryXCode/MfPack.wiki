@@ -1,4 +1,4 @@
-_**The MfPack Methods Library (WinApi.MediaFoundationApi.MfMetLib.pas) contains lots of methods that can be used with Media Foundation.**_
+_**The MfPack Methods Library (WinApi.MediaFoundationApi.MfMetLib.pas) contains lots of methods to be used with Media Foundation.**_
 
 ## Structures
 
@@ -62,6 +62,8 @@ _**The MfPack Methods Library (WinApi.MediaFoundationApi.MfMetLib.pas) contains 
                                          any other visual component that has a THandle (HWND).
 
 `function CreateAudioMediaSinkActivate`  Returns an audio activation object for a renderer.
+
+`function SetSafeStream`                 Deselects all IMFSourceReader streams, and sets the proper stream to prevent error $8007000E (E_OUT_OF_MEMORY).
 
 
 # Topologies
