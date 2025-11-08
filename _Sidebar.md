@@ -4,5 +4,5 @@
 *  [Media Foundation Tools](https://github.com/FactoryXCode/MfPack/wiki/Media-Foundation-Tools)
 *  [How To..](https://github.com/FactoryXCode/MfPack/wiki/How-To..)
 *  [Major changes since version 3.1.5](https://github.com/FactoryXCode/MfPack/wiki/MfPack-3.1.5-Major-Changes)
-*  [MfPackX317 Files](https://github.com/FactoryXCode/MfPack/wiki/MfPackX317-Files)
+*  [MfPackX317 Files](https://github.com/FactoryXCode/MfPack/wiki/MfPackX318-Files)
 *  [MfPack Methods Library Index](https://github.com/FactoryXCode/MfPack/wiki/MfPack-Methods-Library-Index)
