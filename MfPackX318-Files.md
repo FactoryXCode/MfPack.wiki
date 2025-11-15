@@ -253,6 +253,9 @@ consult the reference pages in the [Media Foundation Programming Reference.](htt
 *   WinApi.DirectX.D3D9Caps.pas (d3d9caps.h)
 *   WinApi.DirectX.D3D9Types.pas (d3d9types.h)
 
+### D3D overall
+*   Winapi.DirectX.D3DCompiler (D3DCompiler.h)
+
 ### D3D11
 *   WinApi.DirectX.D3D11.pas (D3D11.h)
 *   WinApi.DirectX.D3D11Shader.pas (D3D11Shader.h)
