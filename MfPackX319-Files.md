@@ -263,6 +263,7 @@ consult the reference pages in the [Media Foundation Programming Reference.](htt
 *   WinApi.DirectX.D3D11_2.pas (D3D11_2.h)
 *   WinApi.DirectX.D3D11_3.pas (D3D11_3.h)
 *   WinApi.DirectX.D3D11_4.pas (D3D11_4.4)
+*   WinApi.DirectX.D3D11SdkLayers.pas (d3d11sdklayers.h)
 
 ### D3D12
 *   WinApi.DirectX.D3D11on12.pas (D3D11on12.h)
