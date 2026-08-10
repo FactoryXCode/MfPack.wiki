@@ -3,7 +3,7 @@
 The complete file listing of MfPack.
 
 MfPack - Media Foundation headers
-Version 7and higher
+Version 7 and higher
 
 Headers and libraries that define all of the Media Foundation APIs.
 
@@ -32,7 +32,7 @@ consult the reference pages in the [Media Foundation Programming Reference.](htt
 * readme1st.txt
 
 #   Packages
-* MfPackX318.dpk  
+* MfPackX320.dpk  
 
 # src (Sources)
   
@@ -283,6 +283,29 @@ consult the reference pages in the [Media Foundation Programming Reference.](htt
 *  WinApi.Dbg.WinMfError.pas
 *  WinApi.Dbg.StiErr.pas
 *  WinApi.Dbg.MFTUtils.pas
+
+## Cast
+* MfCast.pas
+* MfCastChannel.pas
+* MfCastController.pas
+* MfCastDiscovery.pas
+* MfCastHttpServer.pas
+* MfCastInterfaces.pas
+* MfCastMedia.pas
+* MfCastProtocol.pas
+* MfCastTranscode.pas
+* MfCastTransport.pas
+* MfCastTypes.pas
+* MfCastWindowsSupport.pas
+
+## Cast/Media
+* LangTags.pas
+* MfEmbeddedSubtitleReader.pas
+* MfMatroskaSubtitleReader.pas
+* MfPCXConstants.pas
+* MfSubtitleCompositor.pas
+* MfSubtitleFramePump.pas
+* TimedTextClass.pas
 
 
 ### Libraries (see Windows SDK)
