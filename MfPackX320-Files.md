@@ -32,7 +32,7 @@ consult the reference pages in the [Media Foundation Programming Reference.](htt
 * readme1st.txt
 
 #   Packages
-* MfPackX320.dpk  
+* MfPackX400.dpk  
 
 # src (Sources)
   
