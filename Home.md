@@ -44,18 +44,20 @@ Clients use this API to directly access the volume controls on audio endpoint de
   *   D3D12 API
 
 
-### Windows Media
-The full Windows Media API. This API has been added to MfPack to support the Core Audio API.
-
-**Note:** _Delphi's implementation (MMSystem) is just a sub-set of this API._
-
-
+### Windows Media  
+The full Windows Media API. This API has been added to MfPack to support the Core Audio API.  
+  
+** Note: ** _Delphi's implementation (MMSystem) is just a sub-set of this API._  
+  
+### MfPack CAST V2 API    
+Delphi Chromecast subset.
+  
 ### about DirectShow, DirectSound and DirectX
 DirectShow and Clootie DirectX platforms are not included with MfPack. DirectShow and Clootie DirectX are not necessarily needed for MfPack, except for some interfaces that are not yet translated to the latest API's or a sample like DuckingMediaPlayer.
 
 Until Windows 10, both platforms will be operational within the Windows family (that is what MS says).
 If you're not intended to develop applications that rely on Media Foundation or you are a happy owner of a Delphi version that does not includes the translations of DirectShow, DirectSound and DirectX, then we advise you to get the latest DirectShow, DirectSound and DirectX versions:
-[Clootie](http://www.clootie.ru/delphi/index.html) and [DSPack (SourceForce)](https://sourceforge.net/projects/dspack/) or for a maintained version up to Delphi 10.3.3 [DSPack (Github)](https://github.com/micha137/dspack-continued-mirror-for-delphinus).
+[Clootie](http://www.clootie.ru/delphi/index.html) and [DSPack (SourceForce)](https://sourceforge.net/projects/dspack/) or for a maintained version up to Delphi 12 [DSPack (Github)](https://github.com/micha137/dspack-continued-mirror-for-delphinus).
 
 
 This page is always under construction!
