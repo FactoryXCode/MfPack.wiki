@@ -292,7 +292,9 @@ consult the reference pages in the [Media Foundation Programming Reference.](htt
 * MfCastHttpServer.pas
 * MfCastInterfaces.pas
 * MfCastMedia.pas
+* MfCastMediaInterfaces.pas
 * MfCastProtocol.pas
+* MfCastRemux.pas
 * MfCastTranscode.pas
 * MfCastTransport.pas
 * MfCastTypes.pas
@@ -300,6 +302,8 @@ consult the reference pages in the [Media Foundation Programming Reference.](htt
 
 ## Cast/Media
 * LangTags.pas
+* MfCastDirectPreviewPlayer.pas
+* MfCastWindowPreview.pas
 * MfEmbeddedSubtitleReader.pas
 * MfMatroskaSubtitleReader.pas
 * MfPCXConstants.pas
