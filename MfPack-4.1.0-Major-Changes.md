@@ -1,11 +1,19 @@
-# Major changes in MfPack version 3.1.5 Carmel.
+# Major changes in MfPack version 4.1.0 Eels.
 
-**Unit naming convention**
+**Revision**
+MfPack 4.1.0 is a total revision of the latest version 4.0.0 and versions before.
+This also means that some "old code" does not work as expected any more when using this version.
 
-_This version uses a more strict and safer unit naming convention,_
-_where all units are catagorised for use in the rtl unit scope names._
-
-For example:
+**Media streaming**
+Because Media Foundation has a limited way of streaming media,
+this version of MfPack contains the latest streaming APIs that supports Media Foundation.
+Those API's are:
+* FxServe, a reverse proxy server for streaming media on WAN/LAN.
+* Cast, Chromecast subsystem that uses Media Foundation.
+* HEOS-CLI/AVR, Denon and Marantz APIs to stream to these devices.
+  
+  
+**unit scope names**
 
 *  All mediafoundation units are named WinApi.MediafoundationApi.unitname.pas
 *  All Core Audio units are named WinApi.CoreAudioApi.unitname.pas
@@ -14,8 +22,7 @@ For example:
 *  All common WinApi related units are named WinApi.unitname.pas
 *  All Windows Media related units are named WinApi.WinMM.unitname.pas
 *  Etc. 
-
-
+  
 The main reason for these conventions is, to prevent namingclashes when Embarcadero/Idera did not update the rtl to the latest Windows SDK and we did ;-).
 
 For example: 
@@ -33,7 +40,7 @@ Added hresult/errorcode lookup tools.
 
 **Restructured package**
 
-Added "Packages", "Samples" and "Tools" to the map-structure.
+Added "Packages", "Samples", "Tools", "Cast", "Redist", "FxServe" and "Docs" to the map-structure.
 Added "Debug" to the "src" map-structure.
     
 **Notes**
