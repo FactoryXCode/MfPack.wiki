@@ -49,12 +49,21 @@ The full Windows Media API. This API has been added to MfPack to support the Cor
   
 ** Note: ** _Delphi's implementation (MMSystem) is just a sub-set of this API._  
   
-### MfPack CAST V2 API    
-Delphi Chromecast subset.
+### Cast V2.2 API    
+Delphi Chromecast subset.  
+  
+### FxServe V1.1 API
+Lightweight reverse proxy server for audio and video streaming on LAN/WAN.
+  
+### HEOS-CLI and AVR API  
+HEOS CLI and AVR for Delphi provides APIs for controlling HEOS-enabled audio devices from Denon and Marantz.
+It supports player control, volume and mute, music browsing, queues, playlists, grouping and receiver events.
+The APIs use native Windows sockets; no Indy or third-party JSON libraries are needed.  
+  
   
 ### about DirectShow, DirectSound and DirectX
 DirectShow and Clootie DirectX platforms are not included with MfPack. DirectShow and Clootie DirectX are not necessarily needed for MfPack, except for some interfaces that are not yet translated to the latest API's or a sample like DuckingMediaPlayer.
-
+  
 Until Windows 10, both platforms will be operational within the Windows family (that is what MS says).
 If you're not intended to develop applications that rely on Media Foundation or you are a happy owner of a Delphi version that does not includes the translations of DirectShow, DirectSound and DirectX, then we advise you to get the latest DirectShow, DirectSound and DirectX versions:
 [Clootie](http://www.clootie.ru/delphi/index.html) and [DSPack (SourceForce)](https://sourceforge.net/projects/dspack/) or for a maintained version up to Delphi 12 [DSPack (Github)](https://github.com/micha137/dspack-continued-mirror-for-delphinus).
@@ -64,13 +73,14 @@ This page is always under construction!
 
 
 ### Project Members/Contributors:
+* Carmen (carmenh)
 * Ciaran
 * FactoryX (admin)
 * Ian Krigsman
 * Markus (MBulli)
 * Peter Larson (ozships) 
 * Tilo Güldner
-* Tony Kalf
+* Tony Kalf (MaxcomX)
 * TopPlay
 
 
