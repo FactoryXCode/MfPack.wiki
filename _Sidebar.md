@@ -3,6 +3,6 @@
 *  [MfPack Structure](https://github.com/FactoryXCode/MfPack/wiki/MfPack-Structure)
 *  [Media Foundation Tools](https://github.com/FactoryXCode/MfPack/wiki/Media-Foundation-Tools)
 *  [How To..](https://github.com/FactoryXCode/MfPack/wiki/How-To..)
-*  [Major changes since version 3.1.5](https://github.com/FactoryXCode/MfPack/wiki/MfPack-3.1.5-Major-Changes)
+*  [Major changes since version 4.1.0](https://github.com/FactoryXCode/MfPack/wiki/MfPack-4.1.0-Major-Changes)
 *  [MfPackX410 Files](https://github.com/FactoryXCode/MfPack/wiki/MfPackX410-Files)
 *  [MfPack Methods Library Index](https://github.com/FactoryXCode/MfPack/wiki/MfPack-Methods-Library-Index)
