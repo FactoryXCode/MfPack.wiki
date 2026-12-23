@@ -2,7 +2,7 @@
 
 **Revision**
 MfPack 4.1.0 is a total revision of the latest version 4.0.0 and versions before.
-This also means that some "old code" does not work as expected any more when using this version.
+This also means that some "old code" does not work as expected anymore when using this version.
 
 **Media streaming**
 Because Media Foundation has a limited way of streaming media,
