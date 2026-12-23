@@ -33,9 +33,9 @@ Added hresult/errorcode lookup tools.
 
 **Restructured package**
 
-Added "Packages", "Samples" and "Sandbox" to the map-structure.
+Added "Packages", "Samples" and "Tools" to the map-structure.
 Added "Debug" to the "src" map-structure.
-
+    
 **Notes**
 
 - Microsoft is deprecating ActiveX, to be more precise: The name ActiveX.. (What's in a name?)
